@@ -1,0 +1,409 @@
+/* ==========================================
+   PELUNASAN PEMBAYARAN - KONVEKSI FR
+   Modern Rose Payment Theme
+========================================== */
+
+:root {
+    --rose: #c85f8b;
+    --rose-dark: #ad416f;
+    --rose-light: #fff0f6;
+    --rose-soft: #fff8fb;
+    --rose-border: #f1d6e2;
+    --text: #332630;
+    --muted: #8b7b85;
+    --white: #ffffff;
+    --success: #27845c;
+    --shadow: 0 12px 35px rgba(133, 61, 94, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    background:
+        radial-gradient(circle at top left, #fff0f6 0, transparent 35%),
+        #fffafd;
+    min-height: 100vh;
+    padding: 30px 24px 50px;
+}
+
+/* ==========================================
+   TOMBOL KEMBALI
+========================================== */
+
+.back-area {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto 28px;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--rose-dark);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 11px 17px;
+    background: var(--white);
+    border: 1px solid var(--rose-border);
+    border-radius: 12px;
+    transition: 0.25s ease;
+}
+
+.back-btn:hover {
+    background: var(--rose-light);
+    border-color: var(--rose);
+    transform: translateX(-3px);
+}
+
+/* ==========================================
+   CONTAINER UTAMA
+========================================== */
+
+.payment-container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: stretch;
+    gap: 28px;
+}
+
+/* ==========================================
+   BAGIAN KIRI
+========================================== */
+
+.payment-left {
+    background: var(--white);
+    padding: 38px;
+    border: 1px solid var(--rose-border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+
+.payment-left > h1 {
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(23px, 2.5vw, 31px);
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.payment-left > p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 27px;
+}
+
+/* ==========================================
+   KOTAK SISA PEMBAYARAN
+========================================== */
+
+.total-box {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #fff0f6, #fff8fb);
+    border: 1px solid var(--rose-border);
+    border-radius: 19px;
+    padding: 26px;
+    margin-bottom: 32px;
+}
+
+.total-box::after {
+    content: "";
+    position: absolute;
+    width: 115px;
+    height: 115px;
+    right: -35px;
+    top: -40px;
+    border-radius: 50%;
+    background: rgba(200, 95, 139, 0.08);
+    pointer-events: none;
+}
+
+.total-box h2 {
+    position: relative;
+    z-index: 1;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+.total-box h1 {
+    position: relative;
+    z-index: 1;
+    color: var(--rose-dark);
+    font-size: clamp(25px, 3vw, 35px);
+    font-weight: 700;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.total-box p {
+    position: relative;
+    z-index: 1;
+    color: var(--rose-dark) !important;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   INFORMASI REKENING
+========================================== */
+
+.rekening-box h3 {
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.rekening {
+    position: relative;
+    background: var(--white);
+    border: 1px solid var(--rose-border);
+    border-radius: 15px;
+    padding: 19px 20px;
+    margin-bottom: 13px;
+    transition: 0.25s ease;
+}
+
+.rekening:hover {
+    border-color: var(--rose);
+    background: var(--rose-soft);
+    transform: translateY(-2px);
+}
+
+.rekening b {
+    display: inline-block;
+    color: var(--rose-dark);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.rekening p {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.rekening p:first-of-type {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.rekening p:last-of-type {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* ==========================================
+   BAGIAN KANAN - FORM
+========================================== */
+
+.payment-right {
+    background: var(--white);
+    padding: 38px;
+    border: 1px solid var(--rose-border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+
+.payment-right form {
+    width: 100%;
+}
+
+.payment-right label {
+    display: block;
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0 0 9px;
+}
+
+.payment-right input,
+.payment-right select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 47px;
+    padding: 12px 14px;
+    margin: 0 0 21px;
+    border: 1px solid #eadde4;
+    border-radius: 11px;
+    outline: none;
+    background: #fff;
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.payment-right input:focus,
+.payment-right select:focus {
+    border-color: var(--rose);
+    box-shadow: 0 0 0 3px rgba(200, 95, 139, 0.11);
+}
+
+.payment-right input::placeholder {
+    color: #b7a8b0;
+}
+
+.payment-right input[readonly] {
+    color: var(--rose-dark);
+    background: var(--rose-soft);
+    border-color: var(--rose-border);
+    font-weight: 700;
+    cursor: default;
+}
+
+.payment-right select {
+    cursor: pointer;
+}
+
+.payment-right input[type="file"] {
+    padding: 10px;
+    background: var(--rose-soft);
+    border: 1px dashed var(--rose-border);
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.payment-right input[type="file"]::file-selector-button {
+    margin-right: 12px;
+    padding: 8px 12px;
+    color: var(--rose-dark);
+    background: var(--rose-light);
+    border: none;
+    border-radius: 7px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ==========================================
+   TOMBOL KIRIM PELUNASAN
+========================================== */
+
+.payment-right button[type="submit"] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 49px;
+    padding: 13px 20px;
+    margin-top: 4px;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--rose), var(--rose-dark));
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 7px 17px rgba(189, 57, 119, 0.2);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.payment-right button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(189, 57, 119, 0.28);
+}
+
+.payment-right button[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* ==========================================
+   RESPONSIVE TABLET
+========================================== */
+
+@media (max-width: 900px) {
+    body {
+        padding: 24px 18px 40px;
+    }
+
+    .payment-container {
+        grid-template-columns: 1fr;
+        max-width: 650px;
+        gap: 20px;
+    }
+
+    .payment-left,
+    .payment-right {
+        padding: 30px;
+    }
+
+    .total-box h1 {
+        font-size: 31px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVE HP
+========================================== */
+
+@media (max-width: 480px) {
+    body {
+        padding: 17px 12px 30px;
+    }
+
+    .back-area {
+        margin-bottom: 18px;
+    }
+
+    .back-btn {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    .payment-container {
+        gap: 16px;
+    }
+
+    .payment-left,
+    .payment-right {
+        padding: 22px 18px;
+        border-radius: 18px;
+    }
+
+    .payment-left > h1 {
+        font-size: 23px;
+    }
+
+    .payment-left > p {
+        font-size: 12px;
+    }
+
+    .total-box {
+        padding: 21px 18px;
+        border-radius: 15px;
+    }
+
+    .total-box h1 {
+        font-size: 27px;
+    }
+
+    .rekening {
+        padding: 16px;
+    }
+
+    .payment-right input,
+    .payment-right select {
+        font-size: 12px;
+    }
+}

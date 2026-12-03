@@ -1,0 +1,1144 @@
+
+/* =========================================
+   EDIT PRODUK - KONVEKSI FR
+   Modern Rose Dashboard Theme
+========================================= */
+
+.edit-page {
+    min-width: 0;
+    padding-bottom: 30px;
+    color: #49303e;
+}
+
+.edit-page,
+.edit-page * {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.edit-header {
+    margin-bottom: 25px;
+}
+
+.edit-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 22px;
+    color: #947d89;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.edit-back:hover {
+    color: #c85f8b;
+}
+
+.edit-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.edit-title-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 54px;
+    height: 54px;
+    border: 1px solid #f2d4e1;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #fff7fa, #fce7f0);
+    color: #c85f8b;
+    font-size: 25px;
+    box-shadow: 0 5px 14px rgba(200, 95, 139, 0.08);
+}
+
+.edit-eyebrow,
+.edit-section-label {
+    display: block;
+    margin-bottom: 6px;
+    color: #c85f8b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.edit-title h1 {
+    margin: 0 0 6px;
+    color: #49303e;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.edit-title p {
+    margin: 0;
+    color: #947d89;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* CARD */
+
+.edit-card {
+    width: 100%;
+    padding: 27px;
+    border: 1px solid #f1e0e8;
+    border-radius: 17px;
+    background: #ffffff;
+    box-shadow: 0 6px 22px rgba(89, 48, 66, 0.045);
+}
+
+.edit-card-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 27px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f4e8ee;
+}
+
+.edit-card-heading h2 {
+    margin: 0 0 7px;
+    color: #49303e;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.edit-card-heading p {
+    margin: 0;
+    color: #947d89;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.edit-id {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    border: 1px solid #f2d7e3;
+    border-radius: 20px;
+    background: #fff4f8;
+    color: #bd4f80;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* FORM */
+
+.edit-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.edit-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 9px;
+}
+
+.edit-field-full {
+    grid-column: 1 / -1;
+}
+
+.edit-field label {
+    color: #59404e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.edit-field input[type="text"],
+.edit-field input[type="number"],
+.edit-field select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    padding: 0 13px;
+    border: 1px solid #eadbe3;
+    border-radius: 9px;
+    outline: none;
+    background: #fffafd;
+    color: #49303e;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 12px;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease,
+                background 0.2s ease;
+}
+
+.edit-field input:focus,
+.edit-field select:focus {
+    border-color: #c85f8b;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(200, 95, 139, 0.1);
+}
+
+.edit-field input::placeholder {
+    color: #ad9aa5;
+}
+
+.edit-field select {
+    cursor: pointer;
+}
+
+/* GAMBAR PRODUK */
+
+.edit-image-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 17px;
+    border: 1px solid #f1e3ea;
+    border-radius: 12px;
+    background: #fffafd;
+}
+
+.edit-product-image {
+    display: block;
+    flex-shrink: 0;
+    width: 125px;
+    height: 125px;
+    border: 1px solid #f1e0e8;
+    border-radius: 11px;
+    background: #ffffff;
+    object-fit: contain;
+}
+
+.edit-no-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 125px;
+    height: 125px;
+    padding: 10px;
+    border: 1px dashed #e6cbd8;
+    border-radius: 11px;
+    background: #fff4f8;
+    color: #947d89;
+    font-size: 11px;
+    text-align: center;
+}
+
+.edit-image-description {
+    min-width: 0;
+}
+
+.edit-image-description strong {
+    display: block;
+    margin-bottom: 7px;
+    color: #49303e;
+    font-size: 12px;
+}
+
+.edit-image-description p {
+    margin: 0 0 8px;
+    color: #947d89;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.edit-image-description span {
+    color: #bd4f80;
+    font-size: 10px;
+}
+
+.edit-field .edit-file-input {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    border: 1px dashed #e6cbd8;
+    border-radius: 9px;
+    background: #fffafd;
+    color: #947d89;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 11px;
+}
+
+.edit-file-input::file-selector-button {
+    margin-right: 12px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 7px;
+    background: #fce7f0;
+    color: #a83f6d;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* TOMBOL */
+
+.edit-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #f4e8ee;
+}
+
+.edit-cancel-btn,
+.edit-save-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0 20px;
+    border-radius: 9px;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.edit-cancel-btn {
+    border: 1px solid #eadbe3;
+    background: #ffffff;
+    color: #947d89;
+}
+
+.edit-cancel-btn:hover {
+    border-color: #d9b4c6;
+    background: #fffafd;
+    color: #49303e;
+}
+
+.edit-save-btn {
+    border: 1px solid #c85f8b;
+    background: #c85f8b;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(200, 95, 139, 0.13);
+}
+
+.edit-save-btn:hover {
+    border-color: #a83f6d;
+    background: #a83f6d;
+    box-shadow: 0 6px 14px rgba(200, 95, 139, 0.18);
+    transform: translateY(-1px);
+}
+
+/* PESAN ERROR */
+
+.edit-alert {
+    margin-bottom: 20px;
+    padding: 13px 16px;
+    border: 1px solid #f0d1d6;
+    border-radius: 10px;
+    background: #fff5f6;
+    color: #a83f52;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+.edit-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 3px;
+    color: #a58b99;
+    font-size: 10px;
+}
+
+.edit-footer span:first-child {
+    color: #bd4f80;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .edit-card {
+        padding: 20px;
+    }
+
+    .edit-title h1 {
+        font-size: 23px;
+    }
+
+    .edit-form-grid {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 560px) {
+    .edit-card {
+        padding: 16px;
+    }
+
+    .edit-title {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .edit-title-icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 13px;
+        font-size: 21px;
+    }
+
+    .edit-title h1 {
+        font-size: 21px;
+    }
+
+    .edit-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .edit-field-full {
+        grid-column: auto;
+    }
+
+    .edit-card-heading {
+        flex-direction: column;
+    }
+
+    .edit-image-box {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .edit-product-image,
+    .edit-no-image {
+        width: 115px;
+        height: 115px;
+    }
+
+    .edit-form-actions {
+        align-items: stretch;
+        flex-direction: column-reverse;
+    }
+
+    .edit-cancel-btn,
+    .edit-save-btn {
+        width: 100%;
+    }
+
+    .edit-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* =========================================
+   EDIT KATEGORI - KONVEKSI FR
+   Modern Rose Dashboard Theme
+========================================= */
+
+.edit-kategori-page {
+    min-width: 0;
+    padding-bottom: 30px;
+    color: #49303e;
+}
+
+.edit-kategori-page,
+.edit-kategori-page * {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.edit-kategori-header {
+    margin-bottom: 25px;
+}
+
+.edit-kategori-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 22px;
+    color: #947d89;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.edit-kategori-back:hover {
+    color: #c85f8b;
+}
+
+.edit-kategori-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.edit-kategori-title-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 54px;
+    height: 54px;
+    border: 1px solid #f2d4e1;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #fff7fa, #fce7f0);
+    color: #c85f8b;
+    font-size: 25px;
+    box-shadow: 0 5px 14px rgba(200, 95, 139, 0.08);
+}
+
+.edit-kategori-eyebrow,
+.edit-kategori-section-label {
+    display: block;
+    margin-bottom: 6px;
+    color: #c85f8b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.edit-kategori-title h1 {
+    margin: 0 0 6px;
+    color: #49303e;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.edit-kategori-title p {
+    margin: 0;
+    color: #947d89;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* FORM CARD */
+
+.edit-kategori-card {
+    width: 100%;
+    max-width: 850px;
+    padding: 27px;
+    border: 1px solid #f1e0e8;
+    border-radius: 17px;
+    background: #ffffff;
+    box-shadow: 0 6px 22px rgba(89, 48, 66, 0.045);
+}
+
+.edit-kategori-card-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 27px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f4e8ee;
+}
+
+.edit-kategori-card-heading h2 {
+    margin: 0 0 7px;
+    color: #49303e;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.edit-kategori-card-heading p {
+    margin: 0;
+    color: #947d89;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.edit-kategori-id {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    border: 1px solid #f2d7e3;
+    border-radius: 20px;
+    background: #fff4f8;
+    color: #bd4f80;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* INPUT */
+
+.edit-kategori-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.edit-kategori-form-group label {
+    color: #59404e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.edit-kategori-form-group input {
+    display: block;
+    width: 100%;
+    height: 47px;
+    padding: 0 14px;
+    border: 1px solid #eadbe3;
+    border-radius: 9px;
+    outline: none;
+    background: #fffafd;
+    color: #49303e;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 12px;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease,
+                background 0.2s ease;
+}
+
+.edit-kategori-form-group input::placeholder {
+    color: #ad9aa5;
+}
+
+.edit-kategori-form-group input:focus {
+    border-color: #c85f8b;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(200, 95, 139, 0.1);
+}
+
+.edit-kategori-form-group small {
+    color: #a58b99;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* TOMBOL */
+
+.edit-kategori-form-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #f4e8ee;
+}
+
+.edit-kategori-cancel,
+.edit-kategori-save {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 0 20px;
+    border-radius: 9px;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.edit-kategori-cancel {
+    border: 1px solid #eadbe3;
+    background: #ffffff;
+    color: #947d89;
+}
+
+.edit-kategori-cancel:hover {
+    border-color: #d9b4c6;
+    background: #fffafd;
+    color: #49303e;
+}
+
+.edit-kategori-save {
+    border: 1px solid #c85f8b;
+    background: #c85f8b;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(200, 95, 139, 0.13);
+}
+
+.edit-kategori-save:hover {
+    border-color: #a83f6d;
+    background: #a83f6d;
+    box-shadow: 0 6px 14px rgba(200, 95, 139, 0.18);
+    transform: translateY(-1px);
+}
+
+/* PESAN ERROR */
+
+.edit-kategori-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 13px 16px;
+    border: 1px solid #f0d1d6;
+    border-radius: 10px;
+    background: #fff5f6;
+    color: #a83f52;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.edit-kategori-alert-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #f9dfe3;
+    color: #a83f52;
+    font-weight: 800;
+}
+
+/* FOOTER */
+
+.edit-kategori-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 850px;
+    padding: 18px 3px;
+    color: #a58b99;
+    font-size: 10px;
+}
+
+.edit-kategori-footer span:first-child {
+    color: #bd4f80;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .edit-kategori-card {
+        padding: 20px;
+    }
+
+    .edit-kategori-title h1 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 560px) {
+    .edit-kategori-card {
+        padding: 16px;
+    }
+
+    .edit-kategori-title {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .edit-kategori-title-icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 13px;
+        font-size: 21px;
+    }
+
+    .edit-kategori-title h1 {
+        font-size: 21px;
+    }
+
+    .edit-kategori-card-heading {
+        flex-direction: column;
+    }
+
+    .edit-kategori-form-buttons {
+        align-items: stretch;
+        flex-direction: column-reverse;
+    }
+
+    .edit-kategori-cancel,
+    .edit-kategori-save {
+        width: 100%;
+    }
+
+    .edit-kategori-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* =========================================
+   EDIT PELANGGAN - KONVEKSI FR
+   Modern Rose Dashboard Theme
+========================================= */
+
+.edit-pelanggan-page {
+    min-width: 0;
+    padding-bottom: 30px;
+    color: #49303e;
+}
+
+.edit-pelanggan-page,
+.edit-pelanggan-page * {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.edit-pelanggan-header {
+    margin-bottom: 25px;
+}
+
+.edit-pelanggan-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 22px;
+    color: #947d89;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.edit-pelanggan-back:hover {
+    color: #c85f8b;
+}
+
+.edit-pelanggan-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.edit-pelanggan-title-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 54px;
+    height: 54px;
+    border: 1px solid #f2d4e1;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #fff7fa, #fce7f0);
+    color: #c85f8b;
+    font-size: 23px;
+    box-shadow: 0 5px 14px rgba(200, 95, 139, 0.08);
+}
+
+.edit-pelanggan-eyebrow,
+.edit-pelanggan-section-label {
+    display: block;
+    margin-bottom: 6px;
+    color: #c85f8b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.edit-pelanggan-title h1 {
+    margin: 0 0 6px;
+    color: #49303e;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.edit-pelanggan-title p {
+    margin: 0;
+    color: #947d89;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* CARD */
+
+.edit-pelanggan-card {
+    width: 100%;
+    max-width: 950px;
+    padding: 27px;
+    border: 1px solid #f1e0e8;
+    border-radius: 17px;
+    background: #ffffff;
+    box-shadow: 0 6px 22px rgba(89, 48, 66, 0.045);
+}
+
+.edit-pelanggan-card-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 27px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f4e8ee;
+}
+
+.edit-pelanggan-card-heading h2 {
+    margin: 0 0 7px;
+    color: #49303e;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.edit-pelanggan-card-heading p {
+    margin: 0;
+    color: #947d89;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.edit-pelanggan-id {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    border: 1px solid #f2d7e3;
+    border-radius: 20px;
+    background: #fff4f8;
+    color: #bd4f80;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* FORM GRID */
+
+.edit-pelanggan-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.edit-pelanggan-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 9px;
+}
+
+.edit-pelanggan-full {
+    grid-column: 1 / -1;
+}
+
+.edit-pelanggan-field label {
+    color: #59404e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* INPUT */
+
+.edit-pelanggan-field input,
+.edit-pelanggan-field textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid #eadbe3;
+    border-radius: 9px;
+    outline: none;
+    background: #fffafd;
+    color: #49303e;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease,
+                background 0.2s ease;
+}
+
+.edit-pelanggan-field input {
+    height: 47px;
+}
+
+.edit-pelanggan-field textarea {
+    min-height: 125px;
+    resize: vertical;
+}
+
+.edit-pelanggan-field input::placeholder,
+.edit-pelanggan-field textarea::placeholder {
+    color: #ad9aa5;
+}
+
+.edit-pelanggan-field input:focus,
+.edit-pelanggan-field textarea:focus {
+    border-color: #c85f8b;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(200, 95, 139, 0.1);
+}
+
+.edit-pelanggan-field small {
+    color: #a58b99;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* TOMBOL */
+
+.edit-pelanggan-form-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #f4e8ee;
+}
+
+.edit-pelanggan-cancel,
+.edit-pelanggan-save {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 0 20px;
+    border-radius: 9px;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.edit-pelanggan-cancel {
+    border: 1px solid #eadbe3;
+    background: #ffffff;
+    color: #947d89;
+}
+
+.edit-pelanggan-cancel:hover {
+    border-color: #d9b4c6;
+    background: #fffafd;
+    color: #49303e;
+}
+
+.edit-pelanggan-save {
+    border: 1px solid #c85f8b;
+    background: #c85f8b;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(200, 95, 139, 0.13);
+}
+
+.edit-pelanggan-save:hover {
+    border-color: #a83f6d;
+    background: #a83f6d;
+    box-shadow: 0 6px 14px rgba(200, 95, 139, 0.18);
+    transform: translateY(-1px);
+}
+
+/* PESAN ERROR */
+
+.edit-pelanggan-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 13px 16px;
+    border: 1px solid #f0d1d6;
+    border-radius: 10px;
+    background: #fff5f6;
+    color: #a83f52;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.edit-pelanggan-alert-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #f9dfe3;
+    color: #a83f52;
+    font-weight: 800;
+}
+
+/* FOOTER */
+
+.edit-pelanggan-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 950px;
+    padding: 18px 3px;
+    color: #a58b99;
+    font-size: 10px;
+}
+
+.edit-pelanggan-footer span:first-child {
+    color: #bd4f80;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .edit-pelanggan-card {
+        padding: 20px;
+    }
+
+    .edit-pelanggan-title h1 {
+        font-size: 23px;
+    }
+
+    .edit-pelanggan-form-grid {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 560px) {
+    .edit-pelanggan-card {
+        padding: 16px;
+    }
+
+    .edit-pelanggan-title {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .edit-pelanggan-title-icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 13px;
+        font-size: 20px;
+    }
+
+    .edit-pelanggan-title h1 {
+        font-size: 21px;
+    }
+
+    .edit-pelanggan-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .edit-pelanggan-full {
+        grid-column: auto;
+    }
+
+    .edit-pelanggan-card-heading {
+        flex-direction: column;
+    }
+
+    .edit-pelanggan-form-buttons {
+        align-items: stretch;
+        flex-direction: column-reverse;
+    }
+
+    .edit-pelanggan-cancel,
+    .edit-pelanggan-save {
+        width: 100%;
+    }
+
+    .edit-pelanggan-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

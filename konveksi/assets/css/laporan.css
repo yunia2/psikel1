@@ -1,0 +1,260 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+    width: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    background: #fff7fa;
+    color: #4b3b42;
+    overflow-x: hidden;
+}
+
+/* KONTEN LAPORAN: SELALU DI KANAN SIDEBAR */
+body > .main {
+    position: relative;
+    display: block;
+    margin: 0 0 0 235px !important;
+    padding: 30px !important;
+    width: calc(100% - 235px) !important;
+    max-width: none !important;
+    min-width: 0;
+    min-height: 100vh;
+    background: #fff7fa;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+}
+
+/* JUDUL */
+.main h1 {
+    margin: 0 0 8px;
+    color: #4b2635;
+    font-size: clamp(21px, 2vw, 27px);
+    font-weight: 700;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.main h1::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin-top: 12px;
+    background: #d95788;
+    border-radius: 10px;
+}
+
+/* TOMBOL */
+.laporan-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.back-btn,
+.print-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    max-width: 100%;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.2s ease;
+}
+
+.back-btn {
+    color: #c94e7d;
+    background: #fff;
+    border: 1px solid #f3c5d5;
+}
+
+.back-btn:hover {
+    background: #fff0f5;
+}
+
+.print-btn {
+    color: #fff;
+    background: #d95788;
+    border: 1px solid #d95788;
+}
+
+.print-btn:hover {
+    background: #c74475;
+}
+
+/* PEMBUNGKUS TABEL */
+.table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #f5dce5;
+    border-radius: 13px;
+    box-shadow: 0 8px 24px rgba(217, 87, 136, 0.08);
+}
+
+/* TABEL */
+.table-wrapper table {
+    width: 100%;
+    min-width: 0;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: #fff;
+    font-size: 13px;
+}
+
+.table-wrapper th {
+    padding: 14px 12px;
+    background: #fff0f5;
+    color: #8a5366;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    border-bottom: 1px solid #f3d5e0;
+    overflow-wrap: anywhere;
+}
+
+.table-wrapper td {
+    padding: 14px 12px;
+    color: #67515a;
+    border-bottom: 1px solid #f8e8ee;
+    overflow-wrap: anywhere;
+}
+
+.table-wrapper tbody tr:hover td {
+    background: #fffafb;
+}
+
+.table-wrapper tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table-wrapper th:first-child,
+.table-wrapper td:first-child {
+    width: 65px;
+    text-align: center;
+}
+
+.table-wrapper th:nth-child(2),
+.table-wrapper td:nth-child(2) {
+    width: 45%;
+}
+
+.table-wrapper th:nth-child(3),
+.table-wrapper td:nth-child(3) {
+    width: 25%;
+    overflow-wrap: anywhere;
+}
+
+.table-wrapper th:last-child,
+.table-wrapper td:last-child {
+    width: 15%;
+    text-align: center;
+}
+
+.table-wrapper .empty-data {
+    padding: 24px;
+    text-align: center;
+    color: #987582;
+}
+
+/* LAYAR KECIL: SESUAIKAN DENGAN SIDEBAR ADMIN */
+@media (max-width: 700px) {
+    body > .main {
+        margin-left: 190px !important;
+        width: calc(100% - 190px) !important;
+        padding: 18px 12px !important;
+    }
+
+    .laporan-actions {
+        align-items: flex-start;
+        gap: 9px;
+    }
+
+    .back-btn,
+    .print-btn {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+
+    .table-wrapper table {
+        min-width: 480px;
+        table-layout: auto;
+    }
+
+    .table-wrapper th,
+    .table-wrapper td {
+        padding: 11px 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    body > .main {
+        padding: 14px 8px !important;
+    }
+
+    .main h1 {
+        font-size: 19px;
+    }
+}
+
+/* PAKSA KONTEN LAPORAN BERADA DI KANAN SIDEBAR */
+body > .laporan-main {
+    display: block;
+    position: relative;
+    margin-left: 235px !important;
+    width: calc(100% - 235px) !important;
+    max-width: none !important;
+    min-width: 0;
+    min-height: 100vh;
+    padding: 30px;
+    background: #fff7fa;
+    box-sizing: border-box;
+}
+
+/* TABEL MENYESUAIKAN AREA KONTEN */
+.laporan-main .table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+.laporan-main .table-wrapper table {
+    width: 100%;
+}
+
+/* SESUAIKAN DENGAN SIDEBAR PADA LAYAR KECIL */
+@media (max-width: 700px) {
+    body > .laporan-main {
+        margin-left: 190px !important;
+        width: calc(100% - 190px) !important;
+        padding: 18px 12px;
+    }
+}

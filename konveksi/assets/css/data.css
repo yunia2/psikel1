@@ -1,0 +1,2914 @@
+
+/* =========================================
+   DATA.CSS - KONVEKSI FR
+   Rose Dashboard Theme
+   Digunakan bersama oleh menu data admin
+========================================= */
+
+/* HEADER HALAMAN */
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    margin-bottom: 28px;
+}
+
+.page-header-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+}
+
+.page-header-text {
+    min-width: 0;
+}
+
+.page-eyebrow,
+.section-eyebrow {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--pink-dark, #a83f6d);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+}
+
+.page-header h1 {
+    margin: 0 0 7px;
+    color: var(--text, #382630);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.page-header p,
+.card-heading p {
+    margin: 0;
+    color: var(--muted, #947d89);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border: 1px solid #f3d5e2;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #fff4f8, #fce7f0);
+    color: var(--pink-dark, #a83f6d);
+    font-size: 25px;
+    box-shadow: 0 6px 20px rgba(168, 63, 109, 0.06);
+}
+
+/* TOMBOL TAMBAH */
+
+.btn-tambah {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    flex-shrink: 0;
+    padding: 11px 17px;
+    border: 1px solid var(--pink, #c85f8b);
+    border-radius: 11px;
+    background: var(--pink, #c85f8b);
+    color: #fff !important;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+    white-space: nowrap;
+    box-shadow: 0 5px 13px rgba(200, 95, 139, 0.16);
+    transition: background .2s ease, box-shadow .2s ease,
+                transform .2s ease, border-color .2s ease;
+}
+
+.btn-tambah:hover {
+    background: var(--pink-dark, #a83f6d);
+    border-color: var(--pink-dark, #a83f6d);
+    color: #fff !important;
+    box-shadow: 0 7px 17px rgba(168, 63, 109, 0.2);
+    transform: translateY(-1px);
+}
+
+.btn-tambah-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 21px;
+    border: 1px solid rgba(255, 255, 255, .4);
+    border-radius: 7px;
+    background: rgba(255, 255, 255, .15);
+    color: #fff;
+    font-size: 17px;
+    line-height: 1;
+}
+
+/* KARTU KONTEN */
+
+.content-card {
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+    border: 1px solid #f0e3ea;
+    border-radius: 19px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(155, 65, 108, 0.055);
+}
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.card-heading h2 {
+    margin: 0 0 7px;
+    color: var(--text, #382630);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.total-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-shrink: 0;
+    padding: 9px 13px;
+    border: 1px solid #f3d5e2;
+    border-radius: 10px;
+    background: #fff3f8;
+    color: var(--pink-dark, #a83f6d);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--pink, #c85f8b);
+}
+
+/* TABEL */
+
+.table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid #f0e3ea;
+    border-radius: 13px;
+    background: #fff;
+}
+
+.table-wrapper table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    font-size: 12px;
+}
+
+.table-wrapper thead {
+    background: #fff4f8;
+}
+
+.table-wrapper th {
+    padding: 14px 15px;
+    border-bottom: 1px solid #f0e3ea;
+    color: #795168;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .25px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.table-wrapper td {
+    padding: 13px 15px;
+    border-bottom: 1px solid #f5edf1;
+    color: #675461;
+    font-size: 12px;
+    line-height: 1.6;
+    vertical-align: middle;
+}
+
+.table-wrapper tbody tr {
+    transition: background .18s ease;
+}
+
+.table-wrapper tbody tr:hover {
+    background: #fff9fc;
+}
+
+.table-wrapper tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table-wrapper .number-cell {
+    width: 48px;
+    color: #9a8290;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.table-wrapper .name-cell {
+    min-width: 125px;
+    color: var(--text, #382630);
+    font-weight: 700;
+}
+
+.table-wrapper .action-cell {
+    width: 80px;
+    white-space: nowrap;
+}
+
+.table-wrapper .harga-cell {
+    white-space: nowrap;
+    font-weight: 600;
+    color: #59404e;
+}
+
+/* GAMBAR PRODUK */
+
+.produk-img {
+    display: block;
+    width: 54px;
+    height: 54px;
+    object-fit: cover;
+    border: 1px solid #f0e3ea;
+    border-radius: 9px;
+    background: #fff8fb;
+}
+
+.no-image {
+    display: inline-block;
+    max-width: 95px;
+    color: #a38e9a;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* LABEL KATEGORI DAN STOK */
+
+.kategori-label {
+    display: inline-block;
+    padding: 5px 9px;
+    border: 1px solid #f3dce7;
+    border-radius: 7px;
+    background: #fff5f9;
+    color: #8f4b6b;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.stok-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 30px;
+    padding: 5px 9px;
+    border-radius: 7px;
+    background: #f8f1f5;
+    color: #705668;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* TOMBOL AKSI */
+
+.table-wrapper .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 12px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background .2s ease, color .2s ease,
+                border-color .2s ease, transform .2s ease;
+}
+
+.table-wrapper .btn-edit {
+    border-color: #f2d2e0;
+    background: #fff0f6;
+    color: var(--pink-dark, #a83f6d);
+}
+
+.table-wrapper .btn-edit:hover {
+    border-color: var(--pink, #c85f8b);
+    background: var(--pink, #c85f8b);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.table-wrapper .btn:focus-visible,
+.btn-tambah:focus-visible {
+    outline: 3px solid rgba(200, 95, 139, .25);
+    outline-offset: 3px;
+}
+
+/* DATA KOSONG */
+
+.table-wrapper .empty-data {
+    padding: 40px 20px;
+    color: var(--muted, #947d89);
+    text-align: center;
+}
+
+.empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    margin: 0 auto 12px;
+    border: 1px solid #f3d5e2;
+    border-radius: 14px;
+    background: #fff3f8;
+    color: var(--pink-dark, #a83f6d);
+    font-size: 22px;
+}
+
+.empty-data strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--text, #382630);
+    font-size: 13px;
+}
+
+.empty-data p {
+    margin: 0;
+    color: var(--muted, #947d89);
+    font-size: 11px;
+}
+
+/* FOOTER TABEL */
+
+.table-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+    color: var(--muted, #947d89);
+    font-size: 11px;
+}
+
+.table-footer strong {
+    color: var(--pink-dark, #a83f6d);
+}
+
+/* FOOTER HALAMAN */
+
+.main > .footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 27px;
+    padding: 18px 0 5px;
+    border-top: 1px solid #f0e3ea;
+    color: var(--muted, #947d89);
+    font-size: 11px;
+}
+
+.main > .footer strong {
+    color: var(--text, #382630);
+}
+
+.footer-heart {
+    color: var(--pink, #c85f8b);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .content-card {
+        padding: 20px;
+    }
+
+    .table-wrapper th,
+    .table-wrapper td {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 700px) {
+    .page-header {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-bottom: 22px;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+
+    .page-header p {
+        font-size: 12px;
+    }
+
+    .header-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 13px;
+        font-size: 21px;
+    }
+
+    .btn-tambah {
+        padding: 10px 13px;
+    }
+
+    .content-card {
+        padding: 16px;
+        border-radius: 15px;
+    }
+
+    .card-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .card-heading h2 {
+        font-size: 19px;
+    }
+
+    .table-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 420px) {
+    .page-header h1 {
+        font-size: 22px;
+    }
+
+    .page-header-left {
+        gap: 11px;
+    }
+
+    .page-eyebrow,
+    .section-eyebrow {
+        font-size: 9px;
+    }
+
+    .content-card {
+        padding: 12px;
+    }
+}
+
+/* =========================================
+   KARTU KATEGORI - KONVEKSI FR
+========================================= */
+
+.kategori-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: stretch;
+}
+
+.kategori-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 21px;
+    border: 1px solid #f0e3ea;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 7px 22px rgba(155, 65, 108, 0.045);
+    transition: transform .2s ease, box-shadow .2s ease,
+                border-color .2s ease;
+}
+
+.kategori-card:hover {
+    transform: translateY(-3px);
+    border-color: #e9bfd1;
+    box-shadow: 0 12px 27px rgba(155, 65, 108, 0.09);
+}
+
+.kategori-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.kategori-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #f3d5e2;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #fff4f8, #fce7f0);
+    color: #a83f6d;
+    font-size: 23px;
+}
+
+.kategori-status {
+    padding: 6px 9px;
+    border: 1px solid #f3dce7;
+    border-radius: 7px;
+    background: #fff7fa;
+    color: #a45b7c;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.kategori-info {
+    min-width: 0;
+    margin-bottom: 19px;
+}
+
+.kategori-info h3 {
+    margin: 0 0 7px;
+    color: var(--text, #382630);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 19px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.kategori-info p {
+    margin: 0;
+    color: var(--muted, #947d89);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.kategori-total {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-top: auto;
+    margin-bottom: 19px;
+    padding: 12px;
+    border: 1px solid #f5e6ed;
+    border-radius: 11px;
+    background: #fff8fb;
+}
+
+.kategori-total-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: #fce7f0;
+    color: #a83f6d;
+    font-size: 18px;
+}
+
+.kategori-total strong {
+    display: block;
+    margin-bottom: 3px;
+    color: #674257;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.kategori-total small {
+    display: block;
+    color: #947d89;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.kategori-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 7px;
+}
+
+.kategori-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 9px 5px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease,
+                border-color .2s ease;
+}
+
+.kategori-btn-view {
+    border-color: #f0d9e4;
+    background: #fff5f9;
+    color: #995477;
+}
+
+.kategori-btn-view:hover {
+    border-color: #e9bfd1;
+    background: #fce7f0;
+    color: #8e365e;
+}
+
+.kategori-btn-edit {
+    border-color: #f0d9e4;
+    background: #fff0f6;
+    color: #a83f6d;
+}
+
+.kategori-btn-edit:hover {
+    border-color: #c85f8b;
+    background: #c85f8b;
+    color: #fff;
+}
+
+.kategori-btn-delete {
+    border-color: #f0dede;
+    background: #fff7f7;
+    color: #b65b68;
+}
+
+.kategori-btn-delete:hover {
+    border-color: #b65b68;
+    background: #b65b68;
+    color: #fff;
+}
+
+.kategori-btn:focus-visible {
+    outline: 3px solid rgba(200, 95, 139, .22);
+    outline-offset: 2px;
+}
+
+.kategori-empty {
+    grid-column: 1 / -1;
+    padding: 42px 20px;
+    border: 1px dashed #e9cbd9;
+    border-radius: 14px;
+    background: #fffafd;
+    text-align: center;
+}
+
+.kategori-empty strong {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--text, #382630);
+    font-size: 13px;
+}
+
+.kategori-empty p {
+    margin: 0;
+    color: var(--muted, #947d89);
+    font-size: 11px;
+}
+
+/* RESPONSIVE KATEGORI */
+
+@media (max-width: 1100px) {
+    .kategori-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .kategori-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 13px;
+    }
+
+    .kategori-card {
+        padding: 17px;
+    }
+
+    .kategori-info h3 {
+        font-size: 18px;
+    }
+}
+
+/* =========================================
+   DATA PESANAN - KONVEKSI FR
+========================================= */
+
+.order-table-wrapper {
+    border-radius: 13px;
+}
+
+.order-table {
+    min-width: 900px;
+    table-layout: auto;
+}
+
+.order-table th,
+.order-table td {
+    padding: 13px 12px;
+}
+
+.order-table th {
+    font-size: 10px;
+}
+
+.order-table td {
+    font-size: 12px;
+}
+
+.order-table .name-cell {
+    min-width: 85px;
+    white-space: nowrap;
+}
+
+.order-table .tanggal-cell {
+    min-width: 100px;
+    white-space: nowrap;
+}
+
+.order-table .price-cell {
+    min-width: 120px;
+    color: #674257;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.order-input {
+    display: block;
+    width: 100%;
+    min-width: 115px;
+    max-width: 155px;
+    box-sizing: border-box;
+    padding: 9px 10px;
+    border: 1px solid #eadbe3;
+    border-radius: 8px;
+    outline: none;
+    background: #fffafd;
+    color: #59404e;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+select.order-input {
+    min-width: 110px;
+    max-width: 125px;
+    cursor: pointer;
+}
+
+.order-input:focus {
+    border-color: #c85f8b;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(200, 95, 139, .10);
+}
+
+.order-input::placeholder {
+    color: #ad9aa5;
+    opacity: 1;
+}
+
+.order-save-btn {
+    padding: 9px 13px !important;
+    border: 1px solid #c85f8b !important;
+    border-radius: 8px !important;
+    background: #c85f8b !important;
+    color: #fff !important;
+    font-size: 11px !important;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(200, 95, 139, .12);
+}
+
+.order-save-btn:hover {
+    border-color: #a83f6d !important;
+    background: #a83f6d !important;
+}
+
+.order-alert {
+    margin-bottom: 20px;
+    padding: 13px 16px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.order-alert.alert-success {
+    border-color: #cce8d8;
+    background: #f1faf4;
+    color: #287849;
+}
+
+.order-alert.alert-error {
+    border-color: #f0d1d6;
+    background: #fff5f6;
+    color: #a83f52;
+}
+
+@media (max-width: 700px) {
+    .order-table {
+        min-width: 900px;
+    }
+
+    .order-table th,
+    .order-table td {
+        padding: 11px 10px;
+    }
+
+    .order-input {
+        font-size: 11px;
+    }
+}
+
+/* =========================================
+   DATA PEMBAYARAN - KONVEKSI FR
+   Mengikuti tema Dashboard Admin
+========================================= */
+
+.pembayaran-header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border: 1px solid #f2d4e1;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #fff7fa, #fce7f0);
+    color: #c85f8b;
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    box-shadow: 0 5px 14px rgba(200, 95, 139, 0.08);
+}
+
+.pembayaran-table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.pembayaran-table {
+    width: 100%;
+    min-width: 920px;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: auto;
+}
+
+.pembayaran-table th {
+    padding: 14px 13px;
+    background: #fff5f9;
+    color: #947d89;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-align: left;
+    text-transform: uppercase;
+    white-space: nowrap;
+    border-bottom: 1px solid #f1e2e9;
+}
+
+.pembayaran-table td {
+    padding: 15px 13px;
+    color: #59404e;
+    font-size: 12px;
+    line-height: 1.6;
+    vertical-align: middle;
+    border-bottom: 1px solid #f5eaf0;
+}
+
+.pembayaran-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.pembayaran-table tbody tr:hover {
+    background: #fffafd;
+}
+
+.pembayaran-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.pembayaran-table .number-cell {
+    width: 48px;
+    color: #a58b99;
+    font-size: 11px;
+    text-align: center;
+}
+
+.pembayaran-id {
+    display: inline-block;
+    padding: 5px 9px;
+    border: 1px solid #f2dce6;
+    border-radius: 7px;
+    background: #fff5f9;
+    color: #b34f7c;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.pembayaran-table .name-cell {
+    min-width: 145px;
+    max-width: 210px;
+    color: #49303e;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.pembayaran-total {
+    min-width: 125px;
+    color: #745968 !important;
+    font-size: 12px !important;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.pembayaran-table .price-cell {
+    min-width: 130px;
+    color: #bd4f80;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.pembayaran-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 130px;
+    padding: 6px 10px;
+    border: 1px solid #eadfe5;
+    border-radius: 20px;
+    background: #f8f3f6;
+    color: #806b77;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Status pembayaran */
+
+.pembayaran-status.status-lunas {
+    border-color: #cce8d7;
+    background: #effaf3;
+    color: #318052;
+}
+
+.pembayaran-status.status-dp {
+    border-color: #f3dfb5;
+    background: #fff8e9;
+    color: #a87824;
+}
+
+.pembayaran-status.status-menunggu {
+    border-color: #f3dfb5;
+    background: #fff8e9;
+    color: #a87824;
+}
+
+.pembayaran-status.status-ditolak {
+    border-color: #f0d1d6;
+    background: #fff3f4;
+    color: #b44d5b;
+}
+
+.proof-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 11px;
+    border: 1px solid #f0d4e1;
+    border-radius: 8px;
+    background: #fff5f9;
+    color: #b34f7c;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.proof-link:hover {
+    border-color: #c85f8b;
+    background: #fce7f0;
+    color: #a83f6d;
+    transform: translateY(-1px);
+}
+
+.proof-icon {
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.muted-text {
+    color: #ad9aa5;
+    font-size: 11px;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+.pembayaran-empty {
+    padding: 38px 20px !important;
+    text-align: center;
+}
+
+.pembayaran-empty .empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 13px;
+    border-radius: 15px;
+    background: #fff0f6;
+    color: #c85f8b;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.pembayaran-empty p {
+    margin: 0 0 5px;
+    color: #59404e;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.pembayaran-empty span {
+    color: #a58b99;
+    font-size: 11px;
+}
+
+.table-footer .footer-count {
+    color: #947d89;
+    font-size: 11px;
+}
+
+.table-footer .footer-count strong {
+    color: #bd4f80;
+}
+
+@media (max-width: 768px) {
+    .pembayaran-table {
+        min-width: 920px;
+    }
+
+    .pembayaran-table th,
+    .pembayaran-table td {
+        padding: 12px 10px;
+    }
+
+    .pembayaran-header-icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 12px;
+    }
+}
+
+/* =========================================
+   LAPORAN PENJUALAN - KONVEKSI FR
+   Rose Dashboard Theme
+========================================= */
+
+.laporan-page {
+    min-width: 0;
+    padding-bottom: 30px;
+    color: #49303e;
+}
+
+.laporan-page,
+.laporan-page * {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.laporan-page .laporan-header {
+    margin-bottom: 25px;
+}
+
+.laporan-page .laporan-header-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border: 1px solid #f2d4e1;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #fff7fa, #fce7f0);
+    color: #c85f8b;
+    font-size: 19px;
+    font-weight: 800;
+    box-shadow: 0 5px 14px rgba(200, 95, 139, 0.08);
+}
+
+/* FILTER PERIODE */
+
+.laporan-filter {
+    margin-bottom: 24px;
+    padding: 22px 24px;
+    border: 1px solid #f1e0e8;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(89, 48, 66, 0.035);
+}
+
+.laporan-filter-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.laporan-filter-symbol {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #fff0f6;
+    color: #c85f8b;
+    font-size: 20px;
+}
+
+.laporan-filter-title h2 {
+    margin: 0 0 4px;
+    color: #49303e;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.laporan-filter-title p {
+    margin: 0;
+    color: #947d89;
+    font-size: 12px;
+}
+
+.laporan-filter-form {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.laporan-filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 150px;
+}
+
+.laporan-filter-field label {
+    color: #806b77;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.laporan-filter-field select {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 35px 10px 12px;
+    border: 1px solid #eadbe3;
+    border-radius: 9px;
+    outline: none;
+    background: #fffafd;
+    color: #59404e;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.laporan-filter-field select:focus {
+    border-color: #c85f8b;
+    box-shadow: 0 0 0 3px rgba(200, 95, 139, 0.09);
+}
+
+.laporan-filter-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 10px 18px;
+    border: 1px solid #c85f8b;
+    border-radius: 9px;
+    background: #c85f8b;
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.laporan-filter-button:hover {
+    border-color: #a83f6d;
+    background: #a83f6d;
+    transform: translateY(-1px);
+}
+
+/* RINGKASAN */
+
+.laporan-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.laporan-summary-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    min-width: 0;
+    padding: 21px 17px;
+    border: 1px solid #f1e0e8;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(89, 48, 66, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.laporan-summary-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(89, 48, 66, 0.065);
+}
+
+.laporan-summary-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: #fff0f6;
+    color: #c85f8b;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.laporan-summary-icon.icon-transaksi {
+    background: #fff0f6;
+    color: #c85f8b;
+}
+
+.laporan-summary-icon.icon-penjualan {
+    background: #fcebf3;
+    color: #b34f7c;
+    font-size: 14px;
+}
+
+.laporan-summary-icon.icon-produk {
+    background: #f7effb;
+    color: #9365ad;
+}
+
+.laporan-summary-icon.icon-profit {
+    background: #fff2e9;
+    color: #c87948;
+}
+
+.laporan-summary-info {
+    min-width: 0;
+}
+
+.laporan-summary-info > span {
+    display: block;
+    margin-bottom: 8px;
+    color: #947d89;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.laporan-summary-info > strong {
+    display: block;
+    margin-bottom: 7px;
+    color: #49303e;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.laporan-summary-info > small {
+    display: block;
+    color: #a58b99;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* GRAFIK */
+
+.laporan-chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.laporan-chart-card {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid #f1e0e8;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(89, 48, 66, 0.035);
+}
+
+.laporan-section-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 23px;
+}
+
+.laporan-section-heading h2 {
+    margin: 6px 0;
+    color: #49303e;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.laporan-section-heading p {
+    margin: 0;
+    color: #947d89;
+    font-size: 11px;
+}
+
+.laporan-chart-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #f2dce6;
+    border-radius: 10px;
+    background: #fff5f9;
+    color: #c85f8b;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.laporan-chart-area {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    min-width: 0;
+}
+
+.laporan-chart-area canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.laporan-chart-empty {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 20px;
+    background: #fff;
+    text-align: center;
+}
+
+.laporan-chart-empty[hidden] {
+    display: none !important;
+}
+
+.laporan-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 4px;
+    border-radius: 13px;
+    background: #fff0f6;
+    color: #c85f8b;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.laporan-chart-empty strong {
+    color: #59404e;
+    font-size: 12px;
+}
+
+.laporan-chart-empty p {
+    margin: 0;
+    color: #a58b99;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* KARTU TABEL */
+
+.laporan-page .laporan-content-card {
+    margin-bottom: 24px;
+    padding: 23px;
+}
+
+.laporan-page .laporan-card-heading {
+    align-items: center;
+    margin-bottom: 21px;
+}
+
+.laporan-page .laporan-card-heading h2 {
+    margin: 6px 0;
+    color: #49303e;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.laporan-page .laporan-card-heading p {
+    margin: 0;
+    color: #947d89;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* TABEL LAPORAN */
+
+.laporan-page .laporan-table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid #f1e3ea;
+    border-radius: 11px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.laporan-page .laporan-table {
+    width: 100%;
+    min-width: 720px;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: auto;
+    background: #fff;
+}
+
+.laporan-page .laporan-table th {
+    padding: 14px 15px;
+    border-bottom: 1px solid #f1e3ea;
+    background: #fff5f9;
+    color: #947d89;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.45px;
+    text-align: left;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.laporan-page .laporan-table td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #f5eaf0;
+    color: #59404e;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.laporan-page .laporan-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.laporan-page .laporan-table tbody tr:hover {
+    background: #fffafd;
+}
+
+.laporan-page .laporan-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.laporan-page .laporan-table .number-cell {
+    width: 48px;
+    color: #a58b99;
+    text-align: center;
+}
+
+.laporan-page .laporan-table .name-cell {
+    min-width: 145px;
+    color: #49303e;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.laporan-money {
+    min-width: 125px;
+    color: #745968 !important;
+    white-space: nowrap;
+}
+
+.laporan-page .laporan-table .laporan-money-bold {
+    color: #bd4f80 !important;
+    font-weight: 800;
+}
+
+.laporan-profit {
+    min-width: 125px;
+    color: #318052 !important;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.laporan-qty {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 35px;
+    padding: 5px 10px;
+    border: 1px solid #f2dce6;
+    border-radius: 8px;
+    background: #fff5f9;
+    color: #b34f7c;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.laporan-id {
+    display: inline-block;
+    padding: 5px 9px;
+    border: 1px solid #f2dce6;
+    border-radius: 7px;
+    background: #fff5f9;
+    color: #b34f7c;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.laporan-date {
+    min-width: 95px;
+    color: #806b77 !important;
+    white-space: nowrap;
+}
+
+.laporan-status {
+    display: inline-flex;
+    padding: 6px 10px;
+    border: 1px solid #cce8d7;
+    border-radius: 20px;
+    background: #effaf3;
+    color: #318052;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.laporan-status.status-diterima {
+    border-color: #cce8d7;
+    background: #effaf3;
+    color: #318052;
+}
+
+.laporan-status.status-selesai {
+    border-color: #d8d8f3;
+    background: #f3f2ff;
+    color: #7166a8;
+}
+
+.laporan-page .laporan-empty-row {
+    padding: 32px 15px;
+    text-align: center;
+}
+
+.laporan-page .laporan-empty-row p {
+    margin: 8px 0 0;
+    color: #947d89;
+    font-size: 12px;
+}
+
+/* FOOTER TABEL DAN HALAMAN */
+
+.laporan-page .table-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 15px;
+    color: #a58b99;
+    font-size: 10px;
+}
+
+.laporan-page .table-footer > span:last-child {
+    color: #947d89;
+}
+
+.laporan-page .footer {
+    padding: 10px 0 0;
+    color: #a58b99;
+    font-size: 11px;
+    text-align: center;
+}
+
+.laporan-page .footer-heart {
+    color: #c85f8b;
+}
+
+/* RESPONSIF */
+
+@media (max-width: 1200px) {
+    .laporan-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .laporan-chart-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .laporan-page .laporan-header-icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 12px;
+    }
+
+    .laporan-filter {
+        padding: 17px;
+    }
+
+    .laporan-filter-form {
+        align-items: stretch;
+    }
+
+    .laporan-filter-field {
+        flex: 1 1 130px;
+        min-width: 0;
+    }
+
+    .laporan-filter-button {
+        flex: 1 1 100%;
+    }
+
+    .laporan-summary-grid {
+        gap: 12px;
+    }
+
+    .laporan-summary-card {
+        padding: 16px 13px;
+    }
+
+    .laporan-summary-info > strong {
+        font-size: 15px;
+    }
+
+    .laporan-chart-card {
+        padding: 17px;
+    }
+
+    .laporan-chart-area {
+        height: 250px;
+    }
+
+    .laporan-page .laporan-content-card {
+        padding: 16px;
+    }
+
+    .laporan-page .laporan-table {
+        min-width: 720px;
+    }
+
+    .laporan-page .laporan-table th,
+    .laporan-page .laporan-table td {
+        padding: 12px 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    .laporan-summary-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .laporan-summary-card {
+        align-items: center;
+        padding: 17px;
+    }
+
+    .laporan-summary-info > strong {
+        font-size: 16px;
+    }
+
+    .laporan-filter-field {
+        flex-basis: 100%;
+    }
+
+    .laporan-chart-area {
+        height: 230px;
+    }
+
+    .laporan-page .laporan-content-card {
+        padding: 12px;
+    }
+
+    .laporan-page .laporan-card-heading h2 {
+        font-size: 15px;
+    }
+
+    .laporan-page .laporan-card-heading p {
+        font-size: 10px;
+    }
+
+    .laporan-page .table-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* CETAK */
+
+@media print {
+    .laporan-filter,
+    .laporan-page .sidebar,
+    .laporan-page .sidebar-menu {
+        display: none !important;
+    }
+
+    .laporan-page {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .laporan-summary-card,
+    .laporan-chart-card,
+    .laporan-content-card {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .laporan-chart-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .laporan-page .laporan-table-wrapper {
+        overflow: visible;
+    }
+
+    .laporan-page .laporan-table {
+        min-width: 0;
+    }
+}
+
+/* =========================================
+   LAPORAN PRODUK - KONVEKSI FR
+========================================= */
+
+.laporan-produk-page {
+    min-width: 0;
+    padding-bottom: 30px;
+    color: #49303e;
+}
+
+.laporan-produk-page,
+.laporan-produk-page * {
+    box-sizing: border-box;
+}
+
+/* IKON HEADER */
+
+.laporan-produk-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border: 1px solid #f2d4e1;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #fff7fa, #fce7f0);
+    color: #c85f8b;
+    font-size: 22px;
+    font-weight: 800;
+    box-shadow: 0 5px 14px rgba(200, 95, 139, 0.08);
+}
+
+/* KARTU UTAMA */
+
+.laporan-produk-page .laporan-produk-card {
+    min-width: 0;
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid #f1e0e8;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(89, 48, 66, 0.035);
+}
+
+.laporan-produk-page .card-heading h2 {
+    margin: 6px 0;
+    color: #49303e;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.laporan-produk-page .card-heading p {
+    margin: 0;
+    color: #947d89;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* AKSI LAPORAN */
+
+.laporan-produk-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 22px 0;
+    padding: 16px 18px;
+    border: 1px solid #f1e0e8;
+    border-radius: 11px;
+    background: #fffafd;
+}
+
+.laporan-produk-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #947d89;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.laporan-produk-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    background: #fff0f6;
+    color: #c85f8b;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.laporan-cetak-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 17px;
+    border: 1px solid #c85f8b;
+    border-radius: 9px;
+    background: #c85f8b;
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 4px 10px rgba(200, 95, 139, 0.12);
+    transition: all 0.2s ease;
+}
+
+.laporan-cetak-btn:hover {
+    border-color: #a83f6d;
+    background: #a83f6d;
+    box-shadow: 0 6px 14px rgba(200, 95, 139, 0.18);
+    transform: translateY(-1px);
+}
+
+.laporan-cetak-icon {
+    font-size: 15px;
+}
+
+/* TABEL */
+
+.laporan-produk-page .laporan-produk-table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid #f1e3ea;
+    border-radius: 11px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.laporan-produk-page .laporan-produk-table {
+    width: 100%;
+    min-width: 570px;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: auto;
+    background: #fff;
+}
+
+.laporan-produk-page .laporan-produk-table th {
+    padding: 14px 16px;
+    border-bottom: 1px solid #f1e3ea;
+    background: #fff5f9;
+    color: #947d89;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: left;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.laporan-produk-page .laporan-produk-table td {
+    padding: 15px 16px;
+    border-bottom: 1px solid #f5eaf0;
+    color: #59404e;
+    font-size: 12px;
+    line-height: 1.6;
+    vertical-align: middle;
+}
+
+.laporan-produk-page .laporan-produk-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.laporan-produk-page .laporan-produk-table tbody tr:hover {
+    background: #fffafd;
+}
+
+.laporan-produk-page .laporan-produk-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.laporan-produk-page .laporan-produk-table .number-cell {
+    width: 60px;
+    color: #a58b99;
+    text-align: center;
+}
+
+.laporan-produk-page .laporan-produk-table .laporan-nama-produk {
+    min-width: 200px;
+    color: #49303e;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.laporan-produk-page .laporan-produk-table .laporan-harga-produk {
+    min-width: 150px;
+    color: #bd4f80;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* BADGE STOK */
+
+.laporan-stok-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    padding: 6px 11px;
+    border: 1px solid #cce8d7;
+    border-radius: 20px;
+    background: #effaf3;
+    color: #318052;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.laporan-stok-badge.stok-menipis {
+    border-color: #f3dfb5;
+    background: #fff8e9;
+    color: #a87824;
+}
+
+.laporan-stok-badge.stok-habis {
+    border-color: #f0d1d6;
+    background: #fff3f4;
+    color: #b44d5b;
+}
+
+/* DATA KOSONG */
+
+.laporan-produk-empty {
+    padding: 34px 15px;
+    text-align: center;
+}
+
+.laporan-produk-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 12px;
+    border-radius: 13px;
+    background: #fff0f6;
+    color: #c85f8b;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.laporan-produk-empty p {
+    margin: 0 0 6px;
+    color: #59404e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.laporan-produk-empty span {
+    color: #a58b99;
+    font-size: 11px;
+}
+
+/* FOOTER TABEL */
+
+.laporan-produk-page .laporan-produk-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 15px;
+    color: #a58b99;
+    font-size: 10px;
+}
+
+.laporan-produk-page .laporan-produk-footer strong {
+    color: #bd4f80;
+}
+
+/* RESPONSIF */
+
+@media (max-width: 768px) {
+    .laporan-produk-page .laporan-produk-card {
+        padding: 17px;
+    }
+
+    .laporan-produk-actions {
+        align-items: stretch;
+        flex-direction: column;
+        padding: 14px;
+    }
+
+    .laporan-cetak-btn {
+        width: 100%;
+    }
+
+    .laporan-produk-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    .laporan-produk-page .laporan-produk-table th,
+    .laporan-produk-page .laporan-produk-table td {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .laporan-produk-page .laporan-produk-card {
+        padding: 12px;
+    }
+
+    .laporan-produk-page .card-heading h2 {
+        font-size: 15px;
+    }
+
+    .laporan-produk-page .card-heading p {
+        font-size: 10px;
+    }
+
+    .laporan-produk-page .laporan-produk-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* =========================================
+   FORM ONGKIR & STATUS PESANAN
+   KONVEKSI FR - ROSE DASHBOARD
+========================================= */
+
+/* Kolom status pesanan */
+.order-table td > span {
+    display: inline-flex;
+    align-items: center;
+    max-width: 160px;
+    padding: 6px 10px;
+    border: 1px solid #f2dce6;
+    border-radius: 8px;
+    background: #fff5f9;
+    color: #995477;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* Form di dalam tabel */
+.order-table td form {
+    margin: 0;
+}
+
+/* Input ekspedisi dan ongkir */
+.order-table .order-input {
+    width: 145px;
+    min-width: 125px;
+    max-width: 165px;
+    min-height: 37px;
+    box-sizing: border-box;
+    padding: 9px 10px;
+    border: 1px solid #eadbe3;
+    border-radius: 9px;
+    background-color: #fffafd;
+    color: #59404e;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease,
+        background .2s ease;
+}
+
+.order-table select.order-input {
+    width: 150px;
+    cursor: pointer;
+}
+
+.order-table input[type="number"].order-input {
+    width: 145px;
+    font-variant-numeric: tabular-nums;
+}
+
+.order-table .order-input:focus {
+    border-color: #c85f8b;
+    outline: none;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(200, 95, 139, .11);
+}
+
+.order-table .order-input::placeholder {
+    color: #ad9aa5;
+    opacity: 1;
+}
+
+/* Tombol simpan */
+.order-table .order-save-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 37px;
+    padding: 9px 13px !important;
+    border: 1px solid #c85f8b !important;
+    border-radius: 9px !important;
+    background: #c85f8b !important;
+    color: #fff !important;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px !important;
+    font-weight: 700;
+    line-height: 1.4;
+    white-space: nowrap;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(200, 95, 139, .12);
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease,
+        transform .2s ease;
+}
+
+.order-table .order-save-btn:hover {
+    border-color: #a83f6d !important;
+    background: #a83f6d !important;
+    box-shadow: 0 5px 12px rgba(168, 63, 109, .17);
+    transform: translateY(-1px);
+}
+
+.order-table .order-save-btn:focus-visible {
+    outline: 3px solid rgba(200, 95, 139, .22);
+    outline-offset: 3px;
+}
+
+/* Jarak tombol simpan status */
+.order-table td form .order-save-btn {
+    margin-top: 8px;
+}
+
+/* Angka total dan ongkir */
+.order-table .price-cell,
+.order-table td {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Notifikasi berhasil dan gagal */
+.order-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 14px 16px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.order-alert.alert-success {
+    border-color: #cce8d8;
+    background: #f1faf4;
+    color: #287849;
+}
+
+.order-alert.alert-error {
+    border-color: #f0d1d6;
+    background: #fff5f6;
+    color: #a83f52;
+}
+
+/* Tabel pesanan tetap bisa digeser di layar kecil */
+.order-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 1px solid #f0e3ea;
+    border-radius: 13px;
+    background: #fff;
+    -webkit-overflow-scrolling: touch;
+}
+
+.order-table {
+    width: 100%;
+    min-width: 1080px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+}
+
+.order-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #fff4f8;
+}
+
+.order-table tbody tr:hover {
+    background: #fff9fc;
+}
+
+/* Footer tabel */
+.order-table-wrapper + .table-footer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+    color: #947d89;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.order-table-wrapper + .table-footer strong {
+    color: #a83f6d;
+}
+
+/* Responsif */
+@media (max-width: 700px) {
+    .order-table {
+        min-width: 1080px;
+    }
+
+    .order-table th,
+    .order-table td {
+        padding: 11px 10px;
+    }
+
+    .order-table .order-input {
+        min-height: 36px;
+        font-size: 11px;
+    }
+
+    .order-table .order-save-btn {
+        min-height: 36px;
+    }
+
+    .order-table-wrapper + .table-footer {
+        flex-direction: column;
+        gap: 6px;
+    }
+}
+/* =========================================================
+   KONVEKSI FR - DATA PESANAN
+   File: assets/css/data.css
+   ========================================================= */
+
+.order-alert {
+    padding: 14px 18px;
+    margin: 18px 0;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.alert-success {
+    background: #e8f7ee;
+    color: #17663a;
+    border: 1px solid #c6ebd3;
+}
+
+.alert-error {
+    background: #fff0f0;
+    color: #a12626;
+    border: 1px solid #f5cccc;
+}
+
+/* Kartu dan area tabel */
+
+.order-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: visible;
+    border-radius: 12px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.order-table {
+    width: 100%;
+    min-width: 1450px;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 13px;
+}
+
+.order-table thead th {
+    padding: 15px 14px;
+    text-align: left;
+    white-space: nowrap;
+    background: #fff5f8;
+    color: #87415e;
+    border-bottom: 1px solid #f0dce5;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.order-table tbody td {
+    padding: 16px 14px;
+    vertical-align: top;
+    color: #49414a;
+    background: #fff;
+    border-bottom: 1px solid #f1e8ed;
+    line-height: 1.6;
+}
+
+.order-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.order-table tbody tr:hover td {
+    background: #fffafd;
+}
+
+.order-id {
+    color: #a83f6d !important;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.money-cell {
+    min-width: 125px;
+    white-space: nowrap;
+}
+
+.money-cell strong {
+    color: #302631;
+    font-weight: 700;
+}
+
+/* Label jenis pesanan dan status */
+
+.type-chip,
+.status-chip,
+.payment-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.type-chip {
+    background: #f9eaf1;
+    color: #a83f6d;
+    text-transform: capitalize;
+}
+
+.status-chip {
+    max-width: 155px;
+    background: #f3edf1;
+    color: #68515f;
+    white-space: normal;
+}
+
+.payment-chip {
+    margin-top: 6px;
+    white-space: normal;
+}
+
+.payment-chip.paid {
+    background: #e5f7ec;
+    color: #207344;
+}
+
+.payment-chip.partial {
+    background: #fff3d9;
+    color: #946300;
+}
+
+.payment-chip.unpaid {
+    background: #fce9e9;
+    color: #a12626;
+}
+
+/* Nilai kurir, ongkir, dan resi */
+
+.saved-value {
+    display: block;
+    color: #302631;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.saved-note {
+    display: block;
+    margin-top: 4px;
+    color: #25804a;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.resi-cell {
+    min-width: 160px;
+    max-width: 220px;
+    overflow-wrap: anywhere;
+}
+
+.resi-value {
+    display: block;
+    color: #5d3b70;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.empty-resi {
+    display: inline-block;
+    color: #95858e;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* Input */
+
+.order-input {
+    display: block;
+    width: 100%;
+    min-width: 145px;
+    max-width: 220px;
+    min-height: 40px;
+    box-sizing: border-box;
+    margin: 6px 0 12px;
+    padding: 9px 11px;
+    border: 1px solid #e5cbd7;
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: #3e3039;
+    font-family: inherit;
+    font-size: 12px;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.order-input:focus {
+    border-color: #c85f8b;
+    box-shadow: 0 0 0 3px rgba(200, 95, 139, 0.12);
+}
+
+.order-input::placeholder {
+    color: #ad9aa4;
+}
+
+.order-label {
+    display: block;
+    margin-top: 7px;
+    color: #66525e;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Form dan tombol aksi */
+
+.action-cell {
+    min-width: 230px;
+    width: 250px;
+}
+
+.action-form {
+    display: block;
+    margin: 0;
+}
+
+.order-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 39px;
+    margin: 5px 0 10px;
+    padding: 10px 13px;
+    border: none;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.order-btn:hover {
+    transform: translateY(-1px);
+}
+
+.order-btn-primary {
+    background: #c85f8b;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(200, 95, 139, 0.15);
+}
+
+.order-btn-primary:hover {
+    background: #a83f6d;
+}
+
+.order-btn-secondary {
+    background: #f3e5ed;
+    color: #963d65;
+    border: 1px solid #e9cbd9;
+}
+
+.order-btn-secondary:hover {
+    background: #ead2df;
+}
+
+.order-note {
+    display: block;
+    margin: -5px 0 8px;
+    color: #8c7883;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.action-hint {
+    display: block;
+    max-width: 190px;
+    padding: 10px;
+    border-radius: 8px;
+    background: #fff4e0;
+    color: #8b620d;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* Data kosong dan footer tabel */
+
+.empty-data {
+    padding: 35px 20px !important;
+    text-align: center;
+}
+
+.empty-data strong,
+.empty-data span {
+    display: block;
+}
+
+.empty-data strong {
+    color: #6f5361;
+    font-size: 14px;
+}
+
+.empty-data span {
+    margin-top: 5px;
+    color: #988691;
+    font-size: 12px;
+}
+
+.table-footer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    padding: 16px 4px 2px;
+    color: #887581;
+    font-size: 12px;
+}
+
+.table-footer strong {
+    color: #a83f6d;
+}
+
+/* Responsif */
+
+@media (max-width: 768px) {
+    .order-alert {
+        padding: 12px 14px;
+        font-size: 13px;
+    }
+
+    .order-table {
+        min-width: 1350px;
+    }
+
+    .order-table thead th,
+    .order-table tbody td {
+        padding: 12px 10px;
+    }
+
+    .table-footer {
+        flex-direction: column;
+    }
+}
+
+/* =========================================
+   FINAL OVERRIDE - DATA PESANAN KONVEKSI FR
+   Tempel di bagian paling bawah data.css
+========================================= */
+
+.order-table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 1px solid #f0e3ea;
+    border-radius: 13px;
+    background: #fff;
+    -webkit-overflow-scrolling: touch;
+}
+
+.order-table {
+    width: 100%;
+    min-width: 1450px;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: auto;
+    background: #fff;
+    font-size: 12px;
+}
+
+.order-table thead th {
+    position: static;
+    padding: 14px 12px;
+    background: #fff4f8;
+    color: #795168;
+    border-bottom: 1px solid #f0e3ea;
+    font-size: 11px;
+    font-weight: 800;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.order-table tbody td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #f5edf1;
+    color: #675461;
+    background: #fff;
+    font-size: 12px;
+    line-height: 1.6;
+    vertical-align: middle;
+}
+
+.order-table tbody tr:hover td {
+    background: #fff9fc;
+}
+
+.order-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.order-table .order-input {
+    display: block;
+    width: 150px;
+    min-width: 125px;
+    max-width: 180px;
+    min-height: 39px;
+    box-sizing: border-box;
+    margin: 6px 0 10px;
+    padding: 9px 10px;
+    border: 1px solid #eadbe3;
+    border-radius: 9px;
+    outline: none;
+    background: #fffafd;
+    color: #59404e;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+}
+
+.order-table select.order-input {
+    width: 160px;
+    cursor: pointer;
+}
+
+.order-table input[type="number"].order-input {
+    width: 145px;
+}
+
+.order-table .order-input:focus {
+    border-color: #c85f8b;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(200, 95, 139, .11);
+}
+
+.order-table td form {
+    margin: 0;
+}
+
+.order-table .order-save-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    margin: 5px 0 8px;
+    padding: 9px 13px !important;
+    border: 1px solid #c85f8b !important;
+    border-radius: 9px !important;
+    background: #c85f8b !important;
+    color: #fff !important;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px !important;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.order-table .order-save-btn:hover {
+    border-color: #a83f6d !important;
+    background: #a83f6d !important;
+}
+
+.order-table .status-chip {
+    display: inline-flex;
+    max-width: 155px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #f3edf1;
+    color: #68515f;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.order-table .type-chip {
+    display: inline-flex;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #f9eaf1;
+    color: #a83f6d;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.order-table .price-cell,
+.order-table .money-cell {
+    min-width: 125px;
+    color: #674257;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.order-table .resi-cell {
+    min-width: 160px;
+    max-width: 220px;
+    overflow-wrap: anywhere;
+}
+
+.order-table .saved-value,
+.order-table .resi-value {
+    display: block;
+    color: #59404e;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.order-table .empty-resi {
+    color: #a38e9a;
+    font-size: 11px;
+    font-style: italic;
+}
+
+.order-table .action-cell {
+    min-width: 230px;
+    width: 250px;
+}
+
+.order-alert {
+    margin: 18px 0;
+    padding: 13px 16px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.order-alert.alert-success {
+    border-color: #cce8d8;
+    background: #f1faf4;
+    color: #287849;
+}
+
+.order-alert.alert-error {
+    border-color: #f0d1d6;
+    background: #fff5f6;
+    color: #a83f52;
+}
+
+.order-table-wrapper + .table-footer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+    padding: 0 4px;
+    color: #947d89;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.order-table-wrapper + .table-footer strong {
+    color: #a83f6d;
+}
+
+@media (max-width: 768px) {
+    .order-table {
+        min-width: 1450px;
+    }
+
+    .order-table thead th,
+    .order-table tbody td {
+        padding: 12px 10px;
+    }
+
+    .order-table .order-input {
+        min-height: 37px;
+        font-size: 11px;
+    }
+
+    .order-table-wrapper + .table-footer {
+        flex-direction: column;
+    }
+}

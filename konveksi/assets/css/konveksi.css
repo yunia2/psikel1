@@ -1,0 +1,979 @@
+
+/* ==========================================
+   PEMESANAN KONVEKSI - KONVEKSI FR
+   Elegant Rose Atelier
+========================================== */
+
+:root {
+    --konveksi-rose: #c85f8b;
+    --konveksi-rose-dark: #a83f6d;
+    --konveksi-rose-light: #fce7f0;
+    --konveksi-rose-pale: #fff3f8;
+    --konveksi-cream: #fffafc;
+    --konveksi-white: #ffffff;
+    --konveksi-ink: #382630;
+    --konveksi-muted: #947d89;
+    --konveksi-border: #f0dce5;
+    --konveksi-shadow: 0 18px 55px rgba(119, 48, 79, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body.konveksi-body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 8% 12%, rgba(248, 215, 229, 0.4), transparent 30%),
+        radial-gradient(ellipse at 95% 48%, rgba(250, 229, 237, 0.38), transparent 28%),
+        var(--konveksi-cream);
+    color: var(--konveksi-ink);
+    font-family: "DM Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* NAVBAR */
+
+.konveksi-navbar {
+    min-height: 82px;
+    padding: 16px 7.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    background: rgba(255, 255, 255, 0.88);
+    border-bottom: 1px solid var(--konveksi-border);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+.konveksi-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--konveksi-ink);
+    text-decoration: none;
+}
+
+.konveksi-brand-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #d979a1, #b8497b);
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 700;
+    box-shadow: 0 7px 18px rgba(200, 95, 139, 0.2);
+}
+
+.konveksi-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.konveksi-brand-text strong {
+    font-size: 16px;
+    letter-spacing: -0.4px;
+}
+
+.konveksi-brand-text small {
+    color: var(--konveksi-muted);
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.konveksi-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid var(--konveksi-border);
+    border-radius: 50px;
+    background: white;
+    color: var(--konveksi-ink);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.konveksi-back span {
+    color: var(--konveksi-rose);
+    font-size: 18px;
+}
+
+.konveksi-back:hover {
+    border-color: var(--konveksi-rose);
+    color: var(--konveksi-rose-dark);
+    box-shadow: 0 5px 18px rgba(200, 95, 139, 0.1);
+}
+
+/* MAIN HEADING */
+
+.konveksi-main {
+    width: min(1120px, 88%);
+    margin: 0 auto;
+    padding: 55px 0 65px;
+}
+
+.konveksi-heading {
+    max-width: 680px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.konveksi-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-bottom: 19px;
+    padding: 9px 15px;
+    border: 1px solid #f0d3e0;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.8);
+    color: var(--konveksi-rose-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.konveksi-eyebrow-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--konveksi-rose);
+    box-shadow: 0 0 0 4px rgba(200, 95, 139, 0.12);
+}
+
+.konveksi-heading h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(37px, 5vw, 53px);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -1.4px;
+}
+
+.konveksi-heading h1 span {
+    color: var(--konveksi-rose);
+    font-style: italic;
+}
+
+.konveksi-heading > p {
+    max-width: 550px;
+    margin: 18px auto 0;
+    color: var(--konveksi-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* MAIN LAYOUT */
+
+.konveksi-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(285px, 0.8fr);
+    align-items: start;
+    gap: 25px;
+}
+
+/* FORM CARD */
+
+.konveksi-form-card {
+    min-width: 0;
+    padding: 31px;
+    border: 1px solid var(--konveksi-border);
+    border-radius: 23px;
+    background: var(--konveksi-white);
+    box-shadow: var(--konveksi-shadow);
+}
+
+.konveksi-form-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #f4e7ed;
+}
+
+.konveksi-heading-icon {
+    width: 49px;
+    height: 49px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: var(--konveksi-rose-pale);
+    color: var(--konveksi-rose);
+    font-size: 24px;
+}
+
+.konveksi-form-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.konveksi-form-heading p {
+    margin-top: 5px;
+    color: var(--konveksi-muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* ERROR */
+
+.konveksi-alert {
+    margin-top: 20px;
+    padding: 13px 15px;
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    border: 1px solid #efc5d2;
+    border-radius: 12px;
+    background: #fff5f7;
+    color: #9d355b;
+}
+
+.konveksi-alert > span {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #f7dce6;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.konveksi-alert p {
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* SECTION TITLE */
+
+.konveksi-section-title {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 27px 0 20px;
+    color: var(--konveksi-ink);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.konveksi-section-title > span {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: var(--konveksi-rose-pale);
+    color: var(--konveksi-rose-dark);
+    font-family: "Playfair Display", serif;
+    font-size: 12px;
+}
+
+.konveksi-divider {
+    height: 1px;
+    margin-top: 25px;
+    background: #f4e7ed;
+}
+
+/* FORM FIELDS */
+
+.konveksi-field-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 17px;
+}
+
+.konveksi-field {
+    min-width: 0;
+    margin-bottom: 19px;
+}
+
+.konveksi-field-full {
+    grid-column: 1 / -1;
+}
+
+.konveksi-field > label:not(.konveksi-upload-box) {
+    display: block;
+    margin-bottom: 9px;
+    color: #59414e;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.konveksi-field label > span {
+    color: var(--konveksi-rose);
+}
+
+.konveksi-field input:not([type="checkbox"]):not([type="file"]),
+.konveksi-field select,
+.konveksi-field textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 47px;
+    padding: 12px 14px;
+    border: 1px solid #ead9e1;
+    border-radius: 11px;
+    outline: none;
+    background: #fffdfd;
+    color: var(--konveksi-ink);
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.konveksi-field input::placeholder,
+.konveksi-field textarea::placeholder {
+    color: #b4a1ab;
+}
+
+.konveksi-field input:focus,
+.konveksi-field select:focus,
+.konveksi-field textarea:focus {
+    border-color: var(--konveksi-rose);
+    background: white;
+    box-shadow: 0 0 0 4px rgba(200, 95, 139, 0.09);
+}
+
+.konveksi-field select {
+    cursor: pointer;
+}
+
+.konveksi-field textarea {
+    min-height: 100px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.konveksi-input-suffix {
+    position: relative;
+}
+
+.konveksi-input-suffix input {
+    padding-right: 50px !important;
+}
+
+.konveksi-input-suffix > span {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    transform: translateY(-50%);
+    color: var(--konveksi-muted);
+    font-size: 11px;
+    pointer-events: none;
+}
+
+.konveksi-field-hint {
+    margin: -2px 0 12px;
+    color: var(--konveksi-muted);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* SIZE CHECKBOXES */
+
+.konveksi-size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.konveksi-size-option {
+    position: relative;
+    cursor: pointer;
+}
+
+.konveksi-size-option input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.konveksi-size-option > span {
+    min-width: 47px;
+    height: 43px;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ead9e1;
+    border-radius: 11px;
+    background: #fffdfd;
+    color: #705967;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.konveksi-size-option:hover > span {
+    border-color: #dba1b9;
+    background: #fff7fa;
+}
+
+.konveksi-size-option input:checked + span {
+    border-color: var(--konveksi-rose);
+    background: var(--konveksi-rose-pale);
+    color: var(--konveksi-rose-dark);
+    box-shadow: inset 0 0 0 1px var(--konveksi-rose);
+}
+
+.konveksi-size-option input:focus-visible + span {
+    outline: 3px solid rgba(200, 95, 139, 0.25);
+    outline-offset: 3px;
+}
+
+/* FILE UPLOAD */
+
+.konveksi-upload-box {
+    min-height: 92px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border: 1px dashed #dca6bd;
+    border-radius: 13px;
+    background: #fff8fb;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.konveksi-upload-box:hover {
+    border-color: var(--konveksi-rose);
+    background: #fff1f7;
+}
+
+.konveksi-upload-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: white;
+    color: var(--konveksi-rose);
+    box-shadow: 0 4px 13px rgba(168, 63, 109, 0.08);
+    font-size: 25px;
+}
+
+.konveksi-upload-copy {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.konveksi-upload-copy strong {
+    overflow-wrap: anywhere;
+    color: var(--konveksi-ink);
+    font-size: 11px;
+}
+
+.konveksi-upload-copy small {
+    color: var(--konveksi-muted);
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+.konveksi-upload-action {
+    flex-shrink: 0;
+    padding: 9px 11px;
+    border: 1px solid var(--konveksi-border);
+    border-radius: 8px;
+    background: white;
+    color: var(--konveksi-rose-dark);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.konveksi-file-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.konveksi-file-input:focus-visible + .konveksi-upload-box {
+    outline: 3px solid rgba(200, 95, 139, 0.35);
+    outline-offset: 3px;
+}
+
+/* SUBMIT */
+
+.konveksi-submit-area {
+    margin-top: 27px;
+    padding-top: 22px;
+    border-top: 1px solid #f4e7ed;
+}
+
+.konveksi-submit-area > p {
+    margin-bottom: 15px;
+    color: var(--konveksi-muted);
+    font-size: 10px;
+}
+
+.konveksi-submit-area > p span {
+    color: var(--konveksi-rose);
+}
+
+.konveksi-submit {
+    width: 100%;
+    min-height: 53px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #c85f8b, #ad4674);
+    color: white;
+    cursor: pointer;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(200, 95, 139, 0.2);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.konveksi-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(200, 95, 139, 0.3);
+}
+
+.konveksi-submit-arrow {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.2);
+    font-size: 17px;
+}
+
+/* SUMMARY SIDEBAR */
+
+.konveksi-sidebar {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.konveksi-summary-card {
+    padding: 23px;
+    overflow: hidden;
+    border: 1px solid var(--konveksi-border);
+    border-radius: 21px;
+    background: white;
+    box-shadow: var(--konveksi-shadow);
+}
+
+.konveksi-summary-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.konveksi-summary-label {
+    color: #bd7c99;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.konveksi-summary-star {
+    color: var(--konveksi-rose);
+    font-size: 22px;
+}
+
+.konveksi-summary-art {
+    height: 205px;
+    margin: 17px 0 22px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: linear-gradient(140deg, #fff0f6, #f3d0e0);
+}
+
+.konveksi-summary-circle {
+    width: 145px;
+    height: 145px;
+    position: absolute;
+    border: 1px solid rgba(200, 95, 139, 0.28);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 15px rgba(255, 255, 255, 0.2),
+        0 0 0 30px rgba(255, 255, 255, 0.15);
+}
+
+.konveksi-summary-shirt {
+    width: 125px;
+    height: 125px;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 12px 30px rgba(168, 63, 109, 0.12);
+    transform: rotate(-4deg);
+    transition: transform 0.35s ease;
+}
+
+.konveksi-summary-card:hover .konveksi-summary-shirt {
+    transform: rotate(0deg);
+}
+
+.konveksi-summary-shirt svg {
+    width: 110px;
+    height: 110px;
+}
+
+.konveksi-summary-sparkle {
+    position: absolute;
+    z-index: 2;
+    color: var(--konveksi-rose-dark);
+}
+
+.konveksi-summary-sparkle-one {
+    top: 23px;
+    right: 29px;
+    font-size: 24px;
+}
+
+.konveksi-summary-sparkle-two {
+    bottom: 22px;
+    left: 27px;
+    color: #d58eac;
+    font-size: 30px;
+}
+
+.konveksi-summary-card > h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.konveksi-summary-card > p:not(.konveksi-summary-note) {
+    margin-top: 7px;
+    color: var(--konveksi-muted);
+    font-size: 11px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.konveksi-summary-divider {
+    height: 1px;
+    margin: 22px 0 17px;
+    background: var(--konveksi-border);
+}
+
+.konveksi-summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.konveksi-summary-row span {
+    color: var(--konveksi-muted);
+    font-size: 11px;
+}
+
+.konveksi-summary-row strong {
+    color: var(--konveksi-ink);
+    font-size: 12px;
+}
+
+.konveksi-summary-total {
+    margin-top: 7px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border: 1px solid #f0d5e1;
+    border-radius: 13px;
+    background: var(--konveksi-rose-pale);
+}
+
+.konveksi-summary-total > span {
+    color: #82556a;
+    font-size: 11px;
+}
+
+.konveksi-summary-total > strong {
+    color: var(--konveksi-rose-dark);
+    font-size: 17px;
+    overflow-wrap: anywhere;
+    text-align: right;
+}
+
+.konveksi-summary-note {
+    margin-top: 13px;
+    color: var(--konveksi-muted);
+    font-size: 9px;
+    line-height: 1.8;
+}
+
+/* INFO CARDS */
+
+.konveksi-info-card {
+    padding: 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    border: 1px solid var(--konveksi-border);
+    border-radius: 16px;
+    background: white;
+}
+
+.konveksi-info-card-soft {
+    background: #fff5f9;
+}
+
+.konveksi-info-icon {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: var(--konveksi-rose-pale);
+    color: var(--konveksi-rose);
+    font-size: 21px;
+}
+
+.konveksi-info-card h3 {
+    margin: 2px 0 7px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.konveksi-info-card p {
+    color: var(--konveksi-muted);
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.konveksi-footer {
+    min-height: 78px;
+    padding: 20px 7.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid var(--konveksi-border);
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.konveksi-footer > a {
+    color: var(--konveksi-rose-dark);
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.konveksi-footer > span {
+    color: var(--konveksi-muted);
+    font-size: 10px;
+}
+
+.konveksi-footer b {
+    color: var(--konveksi-rose);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .konveksi-main {
+        width: 92%;
+    }
+
+    .konveksi-layout {
+        grid-template-columns: minmax(0, 1.25fr) minmax(250px, 0.8fr);
+        gap: 17px;
+    }
+
+    .konveksi-form-card {
+        padding: 23px;
+    }
+
+    .konveksi-summary-card {
+        padding: 18px;
+    }
+
+    .konveksi-summary-total {
+        padding: 13px;
+    }
+
+    .konveksi-summary-total > strong {
+        font-size: 15px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 680px) {
+    .konveksi-navbar {
+        min-height: 70px;
+        padding: 13px 5%;
+    }
+
+    .konveksi-brand-icon {
+        width: 39px;
+        height: 39px;
+        border-radius: 12px;
+    }
+
+    .konveksi-brand-text strong {
+        font-size: 14px;
+    }
+
+    .konveksi-brand-text small {
+        font-size: 8px;
+        letter-spacing: 1.2px;
+    }
+
+    .konveksi-back {
+        padding: 9px 11px;
+        gap: 5px;
+        font-size: 10px;
+    }
+
+    .konveksi-main {
+        width: 91%;
+        padding: 39px 0 45px;
+    }
+
+    .konveksi-heading {
+        margin-bottom: 29px;
+    }
+
+    .konveksi-heading h1 {
+        font-size: 37px;
+        letter-spacing: -0.8px;
+    }
+
+    .konveksi-heading > p {
+        font-size: 12px;
+    }
+
+    .konveksi-eyebrow {
+        font-size: 9px;
+        letter-spacing: 1.2px;
+    }
+
+    .konveksi-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .konveksi-form-card {
+        padding: 22px 18px;
+        border-radius: 19px;
+    }
+
+    .konveksi-form-heading h2 {
+        font-size: 21px;
+    }
+
+    .konveksi-form-heading p {
+        font-size: 10px;
+    }
+
+    .konveksi-field-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .konveksi-field-full {
+        grid-column: auto;
+    }
+
+    .konveksi-field {
+        margin-bottom: 17px;
+    }
+
+    .konveksi-upload-box {
+        padding: 13px;
+        gap: 10px;
+    }
+
+    .konveksi-upload-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .konveksi-upload-action {
+        padding: 8px;
+        font-size: 9px;
+    }
+
+    .konveksi-sidebar {
+        gap: 14px;
+    }
+
+    .konveksi-summary-card {
+        padding: 20px;
+    }
+
+    .konveksi-summary-art {
+        height: 190px;
+    }
+
+    .konveksi-footer {
+        padding: 20px 5%;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 8px;
+    }
+}
+
+/* REDUCE MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .konveksi-body *,
+    .konveksi-body *::before,
+    .konveksi-body *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

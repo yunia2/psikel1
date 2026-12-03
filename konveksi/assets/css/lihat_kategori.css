@@ -1,0 +1,546 @@
+
+/* =========================================
+   LIHAT KATEGORI - KONVEKSI FR
+   Modern Rose Dashboard Theme
+========================================= */
+
+.lihat-kategori-page {
+    padding-bottom: 30px;
+    color: var(--text, #382630);
+}
+
+/* HEADER */
+
+.lihat-kategori-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 22px;
+    margin-bottom: 28px;
+}
+
+.lihat-kategori-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+    color: var(--muted, #947d89);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.lihat-kategori-back:hover {
+    color: var(--pink-dark, #a83f6d);
+}
+
+.lihat-kategori-back span {
+    font-size: 19px;
+}
+
+.lihat-kategori-title-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.lihat-kategori-title-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #fce7f0, #f8d3e3);
+    color: #a83f6d;
+    font-size: 27px;
+    box-shadow: 0 7px 18px rgba(200, 95, 139, 0.10);
+}
+
+.lihat-kategori-eyebrow {
+    margin: 0 0 6px;
+    color: var(--pink-dark, #a83f6d);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.lihat-kategori-title-row h1 {
+    margin: 0;
+    color: var(--text, #382630);
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+    overflow-wrap: anywhere;
+}
+
+.lihat-kategori-subtitle {
+    margin: 8px 0 0;
+    color: var(--muted, #947d89);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.lihat-kategori-header-actions {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 10px;
+}
+
+.lihat-kategori-add-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 18px;
+    border: 1px solid #bd4f80;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #d779a0, #bd4f80);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 5px 12px rgba(189, 79, 128, 0.16);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lihat-kategori-add-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 7px 16px rgba(189, 79, 128, 0.23);
+}
+
+.lihat-kategori-add-btn span {
+    font-size: 19px;
+    line-height: 1;
+}
+
+/* RINGKASAN KATEGORI */
+
+.lihat-kategori-summary {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 28px;
+    padding: 24px 26px;
+    border: 1px solid #f1d6e2;
+    border-radius: 18px;
+    background: linear-gradient(115deg, #fff4f9, #ffffff 80%);
+    box-shadow: 0 6px 22px rgba(87, 42, 63, 0.035);
+}
+
+.lihat-kategori-summary-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 17px;
+    background: #fce4ef;
+    color: #b94e7d;
+    font-size: 29px;
+}
+
+.lihat-kategori-summary-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.lihat-kategori-summary-info > span {
+    display: block;
+    margin-bottom: 5px;
+    color: #947d89;
+    font-size: 11px;
+}
+
+.lihat-kategori-summary-info h2 {
+    margin: 0;
+    color: #493440;
+    font-size: 18px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.lihat-kategori-summary-info p {
+    margin: 6px 0 0;
+    color: #947d89;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.lihat-kategori-count {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 105px;
+    padding: 12px 17px;
+    border: 1px solid #f0d7e2;
+    border-radius: 13px;
+    background: #ffffff;
+}
+
+.lihat-kategori-count strong {
+    color: #b94e7d;
+    font-size: 27px;
+    line-height: 1.2;
+}
+
+.lihat-kategori-count span {
+    margin-top: 5px;
+    color: #947d89;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* KONTEN DAFTAR PRODUK */
+
+.lihat-kategori-content {
+    overflow: hidden;
+    border: 1px solid #f2e5eb;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 8px 30px rgba(87, 42, 63, 0.045);
+}
+
+.lihat-kategori-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 24px 26px;
+    border-bottom: 1px solid #f4e9ee;
+    background: linear-gradient(120deg, #fff9fc, #ffffff);
+}
+
+.lihat-kategori-section-header h2 {
+    margin: 0;
+    color: #382630;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.lihat-kategori-section-header p {
+    margin: 6px 0 0;
+    color: #947d89;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.lihat-kategori-total-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border: 1px solid #f1d6e2;
+    border-radius: 9px;
+    background: #fff3f8;
+    color: #a83f6d;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* TABEL */
+
+.lihat-kategori-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.lihat-kategori-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.lihat-kategori-table thead {
+    background: #fff8fb;
+}
+
+.lihat-kategori-table th {
+    padding: 15px 20px;
+    border-bottom: 1px solid #f1e5eb;
+    color: #947d89;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.lihat-kategori-table td {
+    padding: 17px 20px;
+    border-bottom: 1px solid #f5edf1;
+    color: #594452;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.lihat-kategori-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.lihat-kategori-table tbody tr:hover {
+    background: #fffafd;
+}
+
+.lihat-kategori-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.lihat-kategori-col-no {
+    width: 65px;
+}
+
+.lihat-kategori-col-action {
+    width: 185px;
+}
+
+.lihat-kategori-number {
+    color: #ad98a4 !important;
+    font-weight: 600;
+}
+
+.lihat-kategori-product-name {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 180px;
+}
+
+.lihat-kategori-product-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: #fff0f6;
+    color: #b94e7d;
+    font-size: 19px;
+}
+
+.lihat-kategori-product-name > span {
+    color: #493440;
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.lihat-kategori-price {
+    color: #a83f6d !important;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.lihat-kategori-stock {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border: 1px solid #f0e2e9;
+    border-radius: 8px;
+    background: #fff8fb;
+    color: #806b77;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* AKSI EDIT DAN HAPUS */
+
+.lihat-kategori-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+
+.lihat-kategori-edit-btn,
+.lihat-kategori-delete-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 32px;
+    padding: 0 10px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.lihat-kategori-edit-btn {
+    border: 1px solid #f0d6e2;
+    background: #fff3f8;
+    color: #a83f6d;
+}
+
+.lihat-kategori-edit-btn:hover {
+    transform: translateY(-1px);
+    background: #fce4ef;
+}
+
+.lihat-kategori-delete-btn {
+    border: 1px solid #f3d6d8;
+    background: #fff5f5;
+    color: #bd5360;
+}
+
+.lihat-kategori-delete-btn:hover {
+    transform: translateY(-1px);
+    background: #ffe8e9;
+}
+
+/* KOSONG */
+
+.lihat-kategori-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 25px;
+    text-align: center;
+}
+
+.lihat-kategori-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    margin-bottom: 19px;
+    border-radius: 24px;
+    background: #fff0f6;
+    color: #c56b94;
+    font-size: 35px;
+}
+
+.lihat-kategori-empty h3 {
+    margin: 0;
+    color: #493440;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.lihat-kategori-empty p {
+    max-width: 410px;
+    margin: 10px 0 22px;
+    color: #947d89;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.lihat-kategori-empty p strong {
+    color: #a83f6d;
+}
+
+.lihat-kategori-empty .lihat-kategori-add-btn {
+    min-height: 42px;
+}
+
+/* FOOTER */
+
+.lihat-kategori-footer {
+    margin-top: 24px;
+    color: #ad98a4;
+    font-size: 11px;
+    text-align: center;
+}
+
+.lihat-kategori-footer span {
+    color: #b94e7d;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .lihat-kategori-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .lihat-kategori-header-actions {
+        width: 100%;
+    }
+
+    .lihat-kategori-header-actions .lihat-kategori-add-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .lihat-kategori-title-row {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .lihat-kategori-title-icon {
+        width: 47px;
+        height: 47px;
+        border-radius: 14px;
+        font-size: 23px;
+    }
+
+    .lihat-kategori-title-row h1 {
+        font-size: 23px;
+    }
+
+    .lihat-kategori-summary {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 13px;
+        padding: 18px;
+    }
+
+    .lihat-kategori-summary-icon {
+        width: 47px;
+        height: 47px;
+        border-radius: 13px;
+        font-size: 24px;
+    }
+
+    .lihat-kategori-summary-info {
+        flex: 1 1 calc(100% - 65px);
+    }
+
+    .lihat-kategori-count {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 10px;
+        width: 100%;
+        padding: 12px 14px;
+    }
+
+    .lihat-kategori-count strong {
+        font-size: 22px;
+    }
+
+    .lihat-kategori-count span {
+        margin-top: 0;
+    }
+
+    .lihat-kategori-section-header {
+        align-items: flex-start;
+        padding: 19px;
+    }
+
+    .lihat-kategori-table th,
+    .lihat-kategori-table td {
+        padding: 14px;
+    }
+
+    .lihat-kategori-col-action {
+        width: auto;
+    }
+}

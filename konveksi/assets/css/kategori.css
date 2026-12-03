@@ -1,0 +1,235 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #fff6fa;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* KONTEN KATEGORI */
+body .main {
+    margin-left: 235px !important;
+    width: calc(100% - 235px) !important;
+    max-width: none !important;
+    min-width: 0;
+    min-height: 100vh;
+    padding: 24px !important;
+    background: #fff6fa;
+}
+
+/* CONTAINER */
+.main .container {
+    width: 100%;
+    max-width: 1150px;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* HEADER */
+.main .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.main .topbar h1 {
+    margin: 0 0 5px;
+    color: #e64f91;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.main .topbar p {
+    margin: 0;
+    color: #987582;
+    font-size: 12px;
+}
+
+/* TOMBOL TAMBAH */
+.main .btn-tambah {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #ff5fa2, #ff9acb);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 5px 14px rgba(255, 95, 162, 0.15);
+    transition: 0.2s;
+}
+
+.main .btn-tambah:hover {
+    transform: translateY(-2px);
+}
+
+/* GRID */
+.main .kategori-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+    align-items: stretch;
+}
+
+/* CARD */
+.main .kategori-card {
+    min-width: 0;
+    padding: 20px 14px;
+    border: 1px solid #f7dfeb;
+    border-radius: 18px;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(255, 95, 162, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.main .kategori-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 95, 162, 0.13);
+}
+
+/* IKON */
+.main .kategori-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff5fa2, #ff9acb);
+    font-size: 23px;
+}
+
+/* TEKS */
+.main .kategori-card h2 {
+    margin: 0 0 6px;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.main .kategori-card p {
+    margin: 0 0 15px;
+    color: #888;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* TOMBOL CARD */
+.main .btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.main .btn-group a {
+    display: block;
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 9px;
+    color: white;
+    font-size: 11px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.main .lihat-btn {
+    background: #4cafef;
+}
+
+.main .edit-btn {
+    background: #ffb347;
+}
+
+.main .hapus-btn {
+    background: #ff5f5f;
+}
+
+.main .btn-group a:hover {
+    opacity: 0.85;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+    body .main {
+        padding: 20px !important;
+    }
+
+    .main .kategori-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+}
+
+/* LAYAR KECIL */
+@media (max-width: 700px) {
+    body .main {
+        margin-left: 190px !important;
+        width: calc(100% - 190px) !important;
+        padding: 15px 10px !important;
+    }
+
+    .main .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 18px;
+    }
+
+    .main .topbar h1 {
+        font-size: 19px;
+    }
+
+    .main .kategori-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .main .kategori-card {
+        padding: 14px 9px;
+        border-radius: 14px;
+    }
+
+    .main .kategori-icon {
+        width: 42px;
+        height: 42px;
+        margin-bottom: 9px;
+        font-size: 20px;
+    }
+
+    .main .kategori-card h2 {
+        font-size: 12px;
+    }
+
+    .main .kategori-card p {
+        font-size: 10px;
+        margin-bottom: 11px;
+    }
+
+    .main .btn-group a {
+        padding: 8px 5px;
+        font-size: 10px;
+    }
+
+    .main .btn-tambah {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+}

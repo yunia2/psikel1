@@ -1,0 +1,371 @@
+
+/* ==============================
+   HALAMAN DATA PESANAN
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: #fff7fa;
+    color: #4b3b42;
+    overflow-x: hidden;
+}
+
+/* AREA KONTEN
+   Lebar mengikuti ruang setelah sidebar */
+.main {
+    margin-left: 235px;
+    width: calc(100% - 235px);
+    min-width: 0;
+    min-height: 100vh;
+    padding: 26px;
+    background: #fff7fa;
+}
+
+/* HEADER */
+.pesanan-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    min-width: 0;
+}
+
+.pesanan-header > div {
+    flex: 1 1 220px;
+    min-width: 0;
+}
+
+.pesanan-header h1 {
+    margin: 0;
+    color: #d95788;
+    font-size: clamp(21px, 2vw, 27px);
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.pesanan-header p {
+    margin: 7px 0 0;
+    color: #987582;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* TOMBOL KEMBALI */
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    border-radius: 10px;
+    background: #d95788;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: normal;
+    text-align: center;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn-back:hover {
+    background: #c74475;
+    transform: translateY(-2px);
+}
+
+/* NOTIFIKASI */
+.pesanan-alert {
+    margin-bottom: 18px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.pesanan-alert.success {
+    background: #eaf8ef;
+    color: #267344;
+    border: 1px solid #c9ecd4;
+}
+
+.pesanan-alert.error {
+    background: #fff0f0;
+    color: #b42335;
+    border: 1px solid #f5cccc;
+}
+
+/* PEMBUNGKUS TABEL */
+.pesanan-table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    background: #fff;
+    border: 1px solid #f5dce5;
+    border-radius: 13px;
+    box-shadow: 0 8px 24px rgba(217, 87, 136, 0.08);
+}
+
+
+/* PEMBUNGKUS TABEL */
+.pesanan-table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background: #fff;
+    border: 1px solid #f5dce5;
+    border-radius: 13px;
+    box-shadow: 0 8px 24px rgba(217, 87, 136, 0.08);
+}
+
+/* TABEL */
+.pesanan-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+/* PEMBAGIAN LEBAR KOLOM */
+.pesanan-table th:nth-child(1) { width: 5%; }
+.pesanan-table th:nth-child(2) { width: 7%; }
+.pesanan-table th:nth-child(3) { width: 13%; }
+.pesanan-table th:nth-child(4) { width: 13%; }
+.pesanan-table th:nth-child(5) { width: 14%; }
+.pesanan-table th:nth-child(6) { width: 17%; }
+.pesanan-table th:nth-child(7) { width: 17%; }
+.pesanan-table th:nth-child(8) { width: 14%; }
+
+.pesanan-table th {
+    padding: 12px 6px;
+    background: #fff0f5;
+    color: #a83e6b;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.pesanan-table td {
+    padding: 10px 6px;
+    border-bottom: 1px solid #f8e8ee;
+    color: #5e4b53;
+    font-size: 11px;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.pesanan-table tbody tr:hover {
+    background: #fffafd;
+}
+
+.pesanan-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.pesanan-table .total-pesanan {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* INPUT DAN SELECT */
+.pesanan-table select,
+.pesanan-table input[type="text"] {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 7px 5px;
+    border: 1px solid #f0d4df;
+    border-radius: 7px;
+    background: #fff;
+    color: #5e4b53;
+    font-family: inherit;
+    font-size: 11px;
+}
+
+.pesanan-table select:focus,
+.pesanan-table input[type="text"]:focus {
+    outline: none;
+    border-color: #d95788;
+    box-shadow: 0 0 0 2px rgba(217, 87, 136, 0.1);
+}
+
+/* FORM DAN TOMBOL */
+.pesanan-table form {
+    margin: 0;
+    min-width: 0;
+}
+
+.pesanan-table button {
+    max-width: 100%;
+    padding: 8px 7px;
+    border: none;
+    border-radius: 7px;
+    background: #d95788;
+    color: #fff;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+.pesanan-table button:hover {
+    background: #c74475;
+}
+
+/* DATA KOSONG */
+.pesanan-table .empty-data {
+    padding: 25px 10px !important;
+    text-align: center;
+    color: #987582;
+}
+
+/* LAYAR KECIL */
+@media (max-width: 1000px) {
+    .pesanan-table {
+        min-width: 820px;
+        table-layout: auto;
+    }
+
+    .pesanan-table th,
+    .pesanan-table td {
+        padding: 10px 8px;
+    }
+}
+
+/* KOLOM STATUS, RESI, EKSPEDISI */
+.pesanan-table select,
+.pesanan-table input[type="text"] {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 9px 8px;
+    border: 1px solid #f0d4df;
+    border-radius: 8px;
+    background: #fff;
+    color: #5e4b53;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.pesanan-table select:focus,
+.pesanan-table input[type="text"]:focus {
+    border-color: #d95788;
+    box-shadow: 0 0 0 3px rgba(217, 87, 136, 0.1);
+}
+
+/* FORM DAN TOMBOL UPDATE */
+.pesanan-table form {
+    margin: 0;
+}
+
+.pesanan-table button {
+    padding: 9px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #d95788;
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.pesanan-table button:hover {
+    background: #c74475;
+    transform: translateY(-1px);
+}
+
+/* DATA KOSONG */
+.pesanan-table .empty-data {
+    padding: 30px 15px !important;
+    text-align: center;
+    color: #987582;
+}
+
+/* LAPTOP / LAYAR SEMPIT */
+@media (max-width: 1000px) {
+    .main {
+        padding: 20px;
+    }
+
+    .pesanan-table {
+        min-width: 820px;
+    }
+}
+
+/* SIDEBAR LEBAR 190PX */
+@media (max-width: 700px) {
+    .main {
+        margin-left: 190px;
+        width: calc(100% - 190px);
+        padding: 15px 10px;
+    }
+
+    .pesanan-header {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .pesanan-header > div {
+        flex-basis: 100%;
+    }
+
+    .pesanan-header h1 {
+        font-size: 21px;
+    }
+
+    .pesanan-header p {
+        font-size: 12px;
+    }
+
+    .btn-back {
+        max-width: 100%;
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .pesanan-table th,
+    .pesanan-table td {
+        padding: 10px 8px;
+        font-size: 11px;
+    }
+}
+
+/* LAYAR SANGAT KECIL */
+@media (max-width: 400px) {
+    .main {
+        padding: 12px 8px;
+    }
+
+    .pesanan-header h1 {
+        font-size: 19px;
+    }
+}

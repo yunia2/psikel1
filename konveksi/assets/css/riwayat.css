@@ -1,0 +1,342 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --pink: #c85f8b;
+    --pink-dark: #a83f6d;
+    --pink-soft: #fff3f8;
+    --pink-light: #fce7f0;
+    --rose: #e8a6c1;
+    --text: #382630;
+    --muted: #947d89;
+    --white: #ffffff;
+    --border: #f1dce6;
+    --green: #27815b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #fff8fb;
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.riwayat-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.riwayat-navbar {
+    min-height: 78px;
+    padding: 16px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+.riwayat-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    color: white;
+    background: var(--pink);
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 17px;
+    color: var(--pink-dark);
+    background: var(--pink-soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.back-btn:hover {
+    color: white;
+    background: var(--pink);
+}
+
+.riwayat-container {
+    width: 100%;
+    max-width: 1440px;
+    padding: 42px 7%;
+    margin: 0 auto;
+    flex: 1;
+}
+
+.riwayat-heading {
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    margin-bottom: 10px;
+    color: var(--pink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.riwayat-heading h1 {
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 38px);
+    line-height: 1.25;
+}
+
+.riwayat-heading > p:last-child {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.riwayat-card {
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(120, 54, 83, .06);
+}
+
+.riwayat-card-heading {
+    padding: 24px 26px;
+    border-bottom: 1px solid var(--border);
+}
+
+.riwayat-card-heading h2 {
+    margin-bottom: 6px;
+    font-size: 17px;
+}
+
+.riwayat-card-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+thead {
+    background: #fff7fa;
+}
+
+th {
+    padding: 16px 18px;
+    color: #806372;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+td {
+    padding: 17px 18px;
+    border-top: 1px solid #f7eaf0;
+    font-size: 13px;
+}
+
+tbody tr {
+    transition: background .2s;
+}
+
+tbody tr:hover {
+    background: #fffafd;
+}
+
+.order-id {
+    color: var(--pink-dark);
+    font-weight: 700;
+}
+
+.order-total {
+    font-weight: 700;
+}
+
+.payment-badge,
+.completed-badge {
+    display: inline-block;
+    padding: 7px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.payment-badge {
+    color: #946128;
+    background: #fff4dc;
+}
+
+.completed-badge {
+    color: var(--green);
+    background: #e8f7ef;
+}
+
+.action-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-detail,
+.action-nota {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 11px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.action-detail {
+    color: white;
+    background: var(--pink);
+}
+
+.action-detail:hover {
+    background: var(--pink-dark);
+}
+
+.action-nota {
+    color: var(--pink-dark);
+    background: var(--pink-soft);
+    border: 1px solid var(--border);
+}
+
+.action-nota:hover {
+    background: var(--pink-light);
+}
+
+.empty-riwayat {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.empty-icon {
+    width: 66px;
+    height: 66px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: var(--pink-soft);
+    color: var(--pink);
+    font-size: 30px;
+}
+
+.empty-riwayat h3 {
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.empty-riwayat p {
+    margin-bottom: 23px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.shop-btn {
+    display: inline-flex;
+    padding: 12px 20px;
+    color: white;
+    background: var(--pink);
+    border-radius: 11px;
+    font-weight: 700;
+}
+
+.shop-btn:hover {
+    background: var(--pink-dark);
+}
+
+.riwayat-footer {
+    padding: 24px;
+    color: var(--muted);
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+    background: white;
+}
+
+@media (max-width: 768px) {
+    .riwayat-navbar {
+        padding: 14px 5%;
+    }
+
+    .riwayat-brand {
+        font-size: 14px;
+    }
+
+    .brand-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .back-btn {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .riwayat-container {
+        padding: 30px 5%;
+    }
+
+    .riwayat-card-heading {
+        padding: 20px;
+    }
+
+    th,
+    td {
+        padding: 14px;
+    }
+}
+
+@media (max-width: 420px) {
+    .riwayat-navbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .riwayat-heading h1 {
+        font-size: 29px;
+    }
+}

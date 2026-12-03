@@ -1,0 +1,681 @@
+
+/* ==========================================
+   PILIH LAYANAN - KONVEKSI FR
+   Premium Rose Collection
+========================================== */
+
+:root {
+    --layanan-rose: #c85f8b;
+    --layanan-rose-dark: #a83f6d;
+    --layanan-rose-light: #fce7f0;
+    --layanan-rose-pale: #fff3f8;
+    --layanan-cream: #fffafc;
+    --layanan-white: #ffffff;
+    --layanan-ink: #382630;
+    --layanan-muted: #947d89;
+    --layanan-border: #f0dce5;
+    --layanan-shadow: 0 20px 60px rgba(119, 48, 79, 0.09);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.layanan-body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 8% 8%, rgba(248, 215, 229, 0.38), transparent 30%),
+        radial-gradient(ellipse at 95% 45%, rgba(250, 229, 237, 0.45), transparent 28%),
+        var(--layanan-cream);
+    color: var(--layanan-ink);
+    font-family: "DM Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* NAVBAR */
+
+.layanan-navbar {
+    width: 100%;
+    min-height: 84px;
+    padding: 17px 7.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.86);
+    border-bottom: 1px solid rgba(240, 220, 229, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.layanan-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--layanan-ink);
+}
+
+.layanan-brand-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #d979a1, #b8497b);
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 700;
+    box-shadow: 0 7px 18px rgba(200, 95, 139, 0.22);
+}
+
+.layanan-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.layanan-brand-text strong {
+    font-size: 16px;
+    letter-spacing: -0.4px;
+}
+
+.layanan-brand-text small {
+    color: var(--layanan-muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.layanan-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 17px;
+    border: 1px solid var(--layanan-border);
+    border-radius: 50px;
+    color: var(--layanan-ink);
+    background: white;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.layanan-back span {
+    font-size: 18px;
+    color: var(--layanan-rose);
+    transition: transform 0.25s ease;
+}
+
+.layanan-back:hover {
+    border-color: var(--layanan-rose);
+    color: var(--layanan-rose-dark);
+    box-shadow: 0 5px 18px rgba(200, 95, 139, 0.10);
+}
+
+.layanan-back:hover span {
+    transform: translateX(-3px);
+}
+
+/* MAIN */
+
+.layanan-main {
+    width: min(1080px, 85%);
+    margin: 0 auto;
+    padding: 65px 0 55px;
+}
+
+/* INTRO */
+
+.layanan-intro {
+    max-width: 690px;
+    margin: 0 auto 48px;
+    text-align: center;
+    position: relative;
+}
+
+.layanan-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-bottom: 20px;
+    padding: 9px 15px;
+    border: 1px solid #f0d3e0;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.75);
+    color: var(--layanan-rose-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.layanan-eyebrow-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--layanan-rose);
+    box-shadow: 0 0 0 4px rgba(200, 95, 139, 0.12);
+}
+
+.layanan-intro h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 5vw, 54px);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -1.6px;
+}
+
+.layanan-intro h1 span {
+    color: var(--layanan-rose);
+    font-style: italic;
+}
+
+.layanan-intro > p {
+    max-width: 510px;
+    margin: 20px auto 0;
+    color: var(--layanan-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.layanan-intro-decoration {
+    position: absolute;
+    top: 15px;
+    right: 1%;
+    color: #e9a8c2;
+    font-size: 38px;
+    opacity: 0.7;
+    animation: layanan-rotate 18s linear infinite;
+}
+
+@keyframes layanan-rotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* CARD GRID */
+
+.layanan-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 27px;
+    align-items: stretch;
+}
+
+.layanan-card {
+    min-width: 0;
+    overflow: hidden;
+    background: var(--layanan-white);
+    border: 1px solid var(--layanan-border);
+    border-radius: 25px;
+    box-shadow: var(--layanan-shadow);
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.layanan-card:hover {
+    transform: translateY(-7px);
+    border-color: #e8b5ca;
+    box-shadow: 0 28px 70px rgba(119, 48, 79, 0.14);
+}
+
+.layanan-card-top {
+    padding: 23px 25px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.layanan-number {
+    color: #c6a5b4;
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.layanan-tag {
+    padding: 8px 11px;
+    border-radius: 50px;
+    background: var(--layanan-rose-pale);
+    color: var(--layanan-rose-dark);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+/* VISUAL */
+
+.layanan-visual {
+    height: 205px;
+    margin: 19px 20px 0;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 19px;
+}
+
+.layanan-visual-custom {
+    background:
+        radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.95), transparent 20%),
+        linear-gradient(135deg, #fff1f7 0%, #f9dce9 50%, #f4c7db 100%);
+}
+
+.layanan-visual-konveksi {
+    background:
+        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.95), transparent 20%),
+        linear-gradient(135deg, #fcebf2 0%, #f5d5e3 48%, #edbfd3 100%);
+}
+
+.layanan-visual-circle {
+    width: 145px;
+    height: 145px;
+    position: absolute;
+    border: 1px solid rgba(200, 95, 139, 0.23);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 15px rgba(255, 255, 255, 0.15),
+        0 0 0 30px rgba(255, 255, 255, 0.12);
+}
+
+.layanan-visual-icon {
+    position: relative;
+    z-index: 1;
+    width: 115px;
+    height: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 15px 35px rgba(168, 63, 109, 0.12);
+    transform: rotate(-5deg);
+    transition: transform 0.4s ease;
+}
+
+.layanan-card:hover .layanan-visual-icon {
+    transform: rotate(0deg) scale(1.06);
+}
+
+.layanan-visual-icon svg {
+    width: 82px;
+    height: 82px;
+    filter: drop-shadow(0 5px 5px rgba(168, 63, 109, 0.08));
+}
+
+.layanan-visual-label {
+    position: absolute;
+    right: 14px;
+    bottom: 13px;
+    color: #99516f;
+    font-family: "Playfair Display", serif;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* CARD CONTENT */
+
+.layanan-card-content {
+    padding: 25px 27px 28px;
+}
+
+.layanan-card-category {
+    color: #bd7c99;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.layanan-card-content h2 {
+    margin-top: 9px;
+    color: var(--layanan-ink);
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.layanan-card-content > p {
+    min-height: 78px;
+    margin-top: 12px;
+    color: var(--layanan-muted);
+    font-size: 12.5px;
+    line-height: 1.9;
+}
+
+.layanan-features {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+    margin: 19px 0 24px;
+}
+
+.layanan-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #68515e;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.layanan-features li > span {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -1px;
+    border-radius: 50%;
+    background: var(--layanan-rose-pale);
+    color: var(--layanan-rose-dark);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* BUTTON */
+
+.layanan-button {
+    min-height: 52px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-radius: 13px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+.layanan-button-custom {
+    background: linear-gradient(110deg, #c85f8b, #ad4674);
+    color: white;
+    box-shadow: 0 8px 18px rgba(200, 95, 139, 0.20);
+}
+
+.layanan-button-konveksi {
+    background: #fff2f7;
+    border: 1px solid #f0d4e1;
+    color: var(--layanan-rose-dark);
+}
+
+.layanan-button:hover {
+    transform: translateY(-2px);
+}
+
+.layanan-button-custom:hover {
+    background: linear-gradient(110deg, #b94e7d, #96345f);
+    box-shadow: 0 12px 25px rgba(200, 95, 139, 0.30);
+}
+
+.layanan-button-konveksi:hover {
+    background: #f9e1ec;
+    box-shadow: 0 8px 20px rgba(200, 95, 139, 0.10);
+}
+
+.layanan-button-arrow {
+    width: 29px;
+    height: 29px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.22);
+    font-size: 17px;
+    transition: transform 0.25s ease;
+}
+
+.layanan-button-konveksi .layanan-button-arrow {
+    background: white;
+}
+
+.layanan-button:hover .layanan-button-arrow {
+    transform: translate(2px, -2px);
+}
+
+/* BOTTOM NOTE */
+
+.layanan-bottom-note {
+    max-width: 550px;
+    margin: 35px auto 0;
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid var(--layanan-border);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.72);
+}
+
+.layanan-note-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: var(--layanan-rose-pale);
+    color: var(--layanan-rose);
+    font-size: 23px;
+}
+
+.layanan-bottom-note strong {
+    color: var(--layanan-ink);
+    font-size: 12px;
+}
+
+.layanan-bottom-note p {
+    margin-top: 5px;
+    color: var(--layanan-muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
+.layanan-footer {
+    min-height: 78px;
+    padding: 20px 7.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid var(--layanan-border);
+    background: rgba(255, 255, 255, 0.65);
+}
+
+.layanan-footer-brand {
+    color: var(--layanan-rose-dark);
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.layanan-footer > span {
+    color: var(--layanan-muted);
+    font-size: 10px;
+}
+
+.layanan-heart {
+    color: var(--layanan-rose);
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 850px) {
+    .layanan-main {
+        width: 90%;
+        padding-top: 50px;
+    }
+
+    .layanan-grid {
+        gap: 18px;
+    }
+
+    .layanan-card-top {
+        padding: 19px 18px 0;
+    }
+
+    .layanan-visual {
+        height: 175px;
+        margin: 16px 14px 0;
+    }
+
+    .layanan-card-content {
+        padding: 22px 20px 23px;
+    }
+
+    .layanan-card-content h2 {
+        font-size: 25px;
+    }
+
+    .layanan-card-content > p {
+        min-height: 100px;
+    }
+
+    .layanan-tag {
+        font-size: 8px;
+        letter-spacing: 0.7px;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 600px) {
+    .layanan-navbar {
+        min-height: 72px;
+        padding: 13px 5%;
+    }
+
+    .layanan-brand-icon {
+        width: 39px;
+        height: 39px;
+        border-radius: 12px;
+    }
+
+    .layanan-brand-text strong {
+        font-size: 14px;
+    }
+
+    .layanan-brand-text small {
+        font-size: 8px;
+        letter-spacing: 1.4px;
+    }
+
+    .layanan-back {
+        padding: 9px 12px;
+        gap: 5px;
+        font-size: 10px;
+    }
+
+    .layanan-main {
+        width: 90%;
+        padding: 42px 0 35px;
+    }
+
+    .layanan-intro {
+        margin-bottom: 32px;
+    }
+
+    .layanan-intro h1 {
+        font-size: 37px;
+        letter-spacing: -1px;
+    }
+
+    .layanan-intro > p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .layanan-eyebrow {
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
+
+    .layanan-intro-decoration {
+        top: -22px;
+        right: 0;
+        font-size: 25px;
+    }
+
+    .layanan-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .layanan-card {
+        border-radius: 21px;
+    }
+
+    .layanan-visual {
+        height: 195px;
+        margin: 17px 17px 0;
+    }
+
+    .layanan-card-content {
+        padding: 23px 22px 24px;
+    }
+
+    .layanan-card-content h2 {
+        font-size: 28px;
+    }
+
+    .layanan-card-content > p {
+        min-height: 0;
+    }
+
+    .layanan-features {
+        margin: 18px 0 22px;
+    }
+
+    .layanan-bottom-note {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .layanan-footer {
+        padding: 20px 5%;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 8px;
+    }
+}
+
+/* REDUCE MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .layanan-body *,
+    .layanan-body *::before,
+    .layanan-body *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

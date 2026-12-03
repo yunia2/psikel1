@@ -1,0 +1,267 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff7fa;
+    color: #4b3b42;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* SIDEBAR TETAP DI KIRI */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 235px;
+    height: 100vh;
+    height: 100dvh;
+    padding: 22px 15px 16px;
+    background: linear-gradient(180deg, #ff5fa2, #ff9acb);
+    box-shadow: 8px 0 25px rgba(255, 95, 162, 0.16);
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+/* JUDUL SIDEBAR */
+.sidebar-title {
+    color: white;
+    text-align: center;
+    font-size: 22px;
+    margin: 0 0 25px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+    flex-shrink: 0;
+}
+
+/* DAFTAR MENU */
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+/* LINK SIDEBAR */
+.sidebar-menu a,
+.logout-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 12px;
+    margin-bottom: 3px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.sidebar-menu a span,
+.logout-link span {
+    white-space: nowrap;
+}
+
+/* HOVER */
+.sidebar-menu a:hover {
+    background: rgba(255,255,255,0.22);
+}
+
+/* MENU AKTIF */
+.sidebar-menu a.active {
+    background: white;
+    color: #c74475;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(160, 38, 91, 0.12);
+}
+
+/* LOGOUT */
+.logout-link {
+    flex-shrink: 0;
+    margin-top: 12px;
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 14px;
+}
+
+.logout-link:hover {
+    background: #c74475;
+}
+
+/* AREA KONTEN PRODUK */
+.main {
+    margin-left: 235px;
+    width: calc(100% - 235px);
+    min-height: 100vh;
+    padding: 28px;
+}
+
+/* HEADER */
+.produk-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.produk-header h1 {
+    margin: 0;
+    color: #d95788;
+    font-size: 27px;
+}
+
+.produk-header p {
+    margin-top: 7px;
+    color: #987582;
+    font-size: 13px;
+}
+
+/* TOMBOL TAMBAH */
+.btn-tambah {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 17px;
+    border-radius: 10px;
+    background: #d95788;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.btn-tambah:hover {
+    background: #c74475;
+    transform: translateY(-2px);
+}
+
+/* PEMBUNGKUS TABEL */
+.produk-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border: 1px solid #f5dce5;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(217, 87, 136, 0.08);
+}
+
+/* TABEL */
+.produk-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.produk-table th {
+    padding: 15px 13px;
+    background: #fff0f5;
+    color: #a83e6b;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.produk-table td {
+    padding: 13px;
+    border-bottom: 1px solid #f8e8ee;
+    color: #5e4b53;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.produk-table tbody tr:hover {
+    background: #fffafd;
+}
+
+.produk-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* GAMBAR */
+.produk-img {
+    display: block;
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 9px;
+    border: 1px solid #f5dce5;
+}
+
+.no-image {
+    color: #a18790;
+    font-size: 11px;
+}
+
+/* TOMBOL EDIT */
+.btn-edit {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 8px;
+    background: #fff0f5;
+    border: 1px solid #f3c5d5;
+    color: #c74475;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-edit:hover {
+    background: #d95788;
+    border-color: #d95788;
+    color: white;
+}
+
+/* DATA KOSONG */
+.empty-data {
+    padding: 35px !important;
+    text-align: center;
+    color: #987582 !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .sidebar {
+        width: 190px;
+        padding: 18px 10px 12px;
+    }
+
+    .sidebar-title {
+        font-size: 19px;
+    }
+
+    .sidebar-menu a,
+    .logout-link {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .main {
+        margin-left: 190px;
+        width: calc(100% - 190px);
+        padding: 18px 12px;
+    }
+
+    .produk-header h1 {
+        font-size: 22px;
+    }
+
+    .produk-header {
+        align-items: flex-start;
+    }
+
+    .produk-table {
+        min-width: 700px;
+    }
+}

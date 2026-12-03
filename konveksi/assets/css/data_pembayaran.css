@@ -1,0 +1,175 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff0f6, #ffe4ef);
+    min-height: 100vh;
+    color: #444;
+}
+
+/* KONTEN DI SEBELAH SIDEBAR ADMIN */
+.main {
+    margin-left: 235px;
+    width: calc(100% - 235px);
+    min-height: 100vh;
+    min-width: 0;
+    padding: 28px;
+    position: relative;
+}
+
+/* KARTU PEMBAYARAN */
+.container {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 25px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(255, 95, 162, 0.12);
+}
+
+/* TOMBOL KEMBALI */
+.btn-back {
+    display: inline-block;
+    padding: 11px 18px;
+    margin-bottom: 22px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff5fa2, #ff9acb);
+    transition: 0.3s;
+}
+
+.btn-back:hover {
+    transform: translateY(-2px);
+}
+
+/* JUDUL */
+h2 {
+    color: #ff5fa2;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+/* TABEL: SCROLL HANYA JIKA DIPERLUKAN */
+.table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+table th {
+    background: linear-gradient(135deg, #ff5fa2, #ff9acb);
+    color: white;
+    padding: 13px 10px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+table td {
+    padding: 13px 10px;
+    text-align: center;
+    border-bottom: 1px solid #f5e6ed;
+    overflow-wrap: anywhere;
+}
+
+table tbody tr:hover {
+    background: #fff8fc;
+}
+
+table td:nth-child(1),
+table td:nth-child(3) {
+    white-space: nowrap;
+}
+
+/* STATUS */
+.status {
+    display: inline-block;
+    background: #fff0f6;
+    color: #e94d91;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* BUKTI PEMBAYARAN */
+.bukti-img {
+    display: block;
+    width: 80px;
+    height: 70px;
+    max-width: 100%;
+    margin: auto;
+    object-fit: cover;
+    border: 2px solid #ffd6e8;
+    border-radius: 10px;
+}
+
+.no-bukti {
+    color: #999;
+    font-size: 12px;
+}
+
+/* LAYAR SEDANG */
+@media (max-width: 1000px) {
+    .main {
+        padding: 20px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    table {
+        min-width: 580px;
+    }
+}
+
+/* SESUAIKAN DENGAN SIDEBAR ADMIN */
+@media (max-width: 700px) {
+    .main {
+        margin-left: 190px;
+        width: calc(100% - 190px);
+        padding: 15px 10px;
+    }
+
+    .container {
+        padding: 14px;
+        border-radius: 14px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    table {
+        min-width: 580px;
+    }
+
+    .btn-back {
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+}
